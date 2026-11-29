@@ -3934,3 +3934,32 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** 5849ff2 — pushed to `origin/main`
+
+---
+
+## Batch 119 — 2026-11-29
+
+**Posts improved (10 total):**
+
+1. **sell-home-fast-westchase** — metaTitle: "Sell Your Home Fast in Westchase FL 2026 | Barrett Henry" (56 chars). Added: metaDescription (152 chars); h1 "Sell Your Westchase FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected into content; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+2. **sell-home-fast-ruskin** — metaTitle: "Sell Your Home Fast in Ruskin FL 2026 | Barrett Henry" (53 chars). Added: metaDescription (155 chars); h1 "Sell Your Ruskin FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+3. **sell-home-fast-lutz** — metaTitle: "Sell Your Home Fast in Lutz FL 2026 | Barrett Henry" (51 chars). Added: metaDescription (153 chars); h1 "Sell Your Lutz FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+4. **sell-home-fast-lithia** — metaTitle: "Sell Your Home Fast in Lithia FL 2026 | Barrett Henry" (53 chars). Added: metaDescription (155 chars); h1 "Sell Your Lithia FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+5. **sell-home-fast-seffner** — metaTitle: "Sell Your Home Fast in Seffner FL 2026 | Barrett Henry" (54 chars). Added: metaDescription (156 chars); h1 "Sell Your Seffner FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+6. **sell-home-fast-riverview** — metaTitle: "Sell Your Home Fast in Riverview FL 2026 | Barrett Henry" (56 chars). Added: metaDescription (158 chars); h1 "Sell Your Riverview FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+7. **sell-home-fast-valrico** — metaTitle: "Sell Your Home Fast in Valrico FL 2026 | Barrett Henry" (54 chars). Added: metaDescription (156 chars); h1 "Sell Your Valrico FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+8. **sell-home-fast-brandon** — metaTitle: "Sell Your Home Fast in Brandon FL 2026 | Barrett Henry" (54 chars). Added: metaDescription (157 chars); h1 "Sell Your Brandon FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+9. **sell-home-fast-tampa** — metaTitle: "Sell Your Home Fast in Tampa FL 2026 | Barrett Henry" (52 chars). Added: metaDescription (161 chars); h1 "Sell Your Tampa FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+10. **sell-home-fast-weeki-wachee** — metaTitle: "Sell Your Home Fast in Weeki Wachee FL 2026 | Barrett Henry" (59 chars). Added: metaDescription (157 chars); h1 "Sell Your Weeki Wachee FL Home Fast: Pricing, Strategy, and What Local Sellers Need to Know"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-11-28.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
