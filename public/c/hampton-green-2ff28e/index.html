@@ -81,7 +81,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .ctab .p{display:block;font-size:22px;font-weight:700;line-height:1;}
 .ctab .d{display:block;font-size:10px;margin-top:4px;}
 .ctab.on{color:#fff;background:rgba(255,255,255,.08);border-bottom-color:var(--red);}
-.ctab:focus-visible,#px:focus-visible,#po:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+.ctab:focus-visible,#px:focus-visible,#po:focus-visible,#ba:focus-visible{outline:2px solid #fff;outline-offset:2px;}
 .rows{padding:20px 24px;}
 .row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;}
 .row:last-child{border-bottom:none;}
@@ -90,6 +90,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .row .v{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;color:#fff;}
 .row.cost .v{color:#FF8894;}
 .row.tot{border-top:2px solid rgba(255,255,255,.25);border-bottom:none;margin-top:6px;padding-top:13px;font-weight:700;}
+#ba{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:6px;color:#fff;font-weight:700;margin-left:4px;}
 #po{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:8px;color:#fff;font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px;padding:8px 10px;width:130px;text-align:right;font-variant-numeric:tabular-nums;}
 .netout{background:var(--navy);padding:28px 24px;text-align:center;border-top:1px solid var(--line);display:grid;gap:18px;}
 .netout .k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--lt);font-weight:700;}
@@ -297,7 +298,7 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
       <div class="ctabs">
         <button class="ctab" data-c="1"><span class="p">1%</span><span class="d">You bring the buyer</span></button>
         <button class="ctab" data-c="4"><span class="p">4%</span><span class="d">My marketing</span></button>
-        <button class="ctab on" data-c="6"><span class="p">6%</span><span class="d">Two agents</span></button>
+        <button class="ctab on" data-c="3"><span class="p">3%</span><span class="d">Buyer has an agent</span></button>
       </div>
 
       <div class="rows">
@@ -308,7 +309,8 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
         <div class="row cost"><span class="i">Deed Prep, Lien Search, Recording, Wire</span><span class="v">$480</span></div>
         <div class="row cost"><span class="i">HOA Estoppel<small>Estimated</small></span><span class="v">$300</span></div>
         <div class="row cost"><span class="i">Property Tax Proration<small>Based on $3,027/yr, mid December closing</small></span><span class="v" id="rt">$0</span></div>
-        <div class="row cost"><span class="i">Real Estate Commission <span id="rp">(6%)</span></span><span class="v" id="r3">$0</span></div>
+        <div class="row cost"><span class="i">Listing Commission <span id="rp">(3%)</span></span><span class="v" id="r3">$0</span></div>
+        <div class="row cost" id="barow"><span class="i">Buyer's Agent Compensation<small>Your decision, set separately with your written OK. Any amount, including 0%. <input type="text" id="ba" value="3" inputmode="decimal" aria-label="Buyer agent compensation percent" style="width:52px;padding:4px 6px;font-size:13px;">%</small></span><span class="v" id="r3b">$0</span></div>
         <div class="row cost"><span class="i">Transaction Services Fee</span><span class="v">$495</span></div>
         <div class="row"><span class="i">Marketing &amp; Photography<small>Every bit of it, paid by me</small></span><span class="v" style="color:var(--good);">$0</span></div>
         <div class="row tot"><span class="i">Total Costs</span><span class="v" id="r4">$0</span></div>
@@ -337,10 +339,10 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
       <tbody>
         <tr id="c1"><td>You bring the buyer (1%)</td><td class="r" id="c1c"></td><td class="r b" id="c1n"></td></tr>
         <tr id="c4"><td>My marketing brings the buyer (4%)</td><td class="r" id="c4c"></td><td class="r b" id="c4n"></td></tr>
-        <tr id="c6" class="star"><td>Another agent brings the buyer (6%)</td><td class="r" id="c6c"></td><td class="r b" id="c6n"></td></tr>
+        <tr id="c3" class="star"><td>Buyer has an agent (3% to me, plus <span id="c3ba">3</span>% buyer's agent)</td><td class="r" id="c3c"></td><td class="r b" id="c3n"></td></tr>
       </tbody>
     </table></div>
-    <p class="note" style="margin-top:14px;">In the 6% scenario, I split the commission with the buyer's agent. Buyer agent compensation is your decision, and we can set it at whatever level you choose. I will show you how that choice affects your buyer pool before you make it.</p>
+    <p class="note" style="margin-top:14px;">The 1% applies to any buyer you find yourself, before or during the listing, who does not have their own agent. That holds even if I help with the paperwork or refer a lender. If the buyer has an agent, my fee is 3%, and anything paid to the buyer's agent is a separate decision that needs your written OK. Every fee is paid only at a closing. Adjust the buyer's agent percentage above to see how that choice affects your net.</p>
   </div>
 </section>
 
@@ -435,6 +437,8 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
       <div class="card green"><span class="n">$0</span><div class="t">Marketing reimbursement</div><div class="d">If you cancel, the photography, tour, ads and everything else I paid for stays my cost. You never get a bill for it.</div></div>
       <div class="card"><span class="n">Both</span><div class="t">Either of us can walk</div><div class="d">Mutual, simple and in writing. No penalties on either side.</div></div>
       <div class="card"><span class="n">$495</span><div class="t">The only other fee</div><div class="d">A flat transaction services fee, paid only at a closing. No admin, processing or marketing charges anywhere.</div></div>
+      <div class="card green"><span class="n">$0</span><div class="t">For turning down an offer</div><div class="d">Say no to any offer, even full price, and you owe nothing. Fees are paid only when a sale closes.</div></div>
+      <div class="card"><span class="n">You</span><div class="t">Approve every price change</div><div class="d">The list price never moves without your written OK.</div></div>
     </div>
 
     <h2 style="font-size:22px;margin-top:34px;">How I communicate</h2>
@@ -444,7 +448,7 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
       <li><b>A data review at day 14</b><span>If we do not have an offer by then, I send you the numbers and a recommendation. You make every decision.</span></li>
       <li><b>Email first</b><span>You asked for written records, so email is our default. You always have a paper trail.</span></li>
     </ul>
-    <p class="note" style="margin-top:14px;">One standard clause survives a cancellation: if you later sell to a buyer who toured the home during my listing, the agreed fee applies to that sale. That is the only string, and it protects the work, not the contract.</p>
+    <p class="note" style="margin-top:14px;">One clause survives a cancellation, for 90 days: if you sell to a buyer who was shown or introduced to the home during my listing, the agreed fee applies to that sale. It ends the moment you list with another brokerage. That is the only string, and it protects the work, not the contract.</p>
   </div>
 </section>
 
@@ -524,16 +528,18 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
   var TAX  = 3027 * (348 / 365);               // Jan 1 to Dec 15 seller share
   var BROK = 495;                              // REMAX Collective transaction fee
   var MIN = 230000, MAX = 300000;
-  var comm = 6;
+  var comm = 3;
 
   function title(p){ return p <= 100000 ? p * 0.00575 : 575 + (p - 100000) * 0.005; }
   function money(n){ return (n < 0 ? '-$' : '$') + Math.abs(Math.round(n)).toLocaleString('en-US'); }
+  function baPct(){ var n = parseFloat(document.getElementById('ba').value.replace(/[^0-9.]/g,'')); return isNaN(n) ? 0 : Math.min(n, 6); }
   function num(id){ var n = parseInt(document.getElementById(id).value.replace(/[^0-9]/g,''),10); return isNaN(n) ? 0 : n; }
 
   function calc(p, c){
-    var doc = p * 0.007, ti = title(p), cm = p * (c / 100);
-    var total = doc + ti + FLAT + TAX + cm + BROK;
-    return { doc:doc, ti:ti, cm:cm, total:total, net:p - total };
+    var ba = c === 3 ? baPct() : 0;
+    var doc = p * 0.007, ti = title(p), cm = p * (c / 100), bac = p * (ba / 100);
+    var total = doc + ti + FLAT + TAX + cm + bac + BROK;
+    return { doc:doc, ti:ti, cm:cm, bac:bac, total:total, net:p - total };
   }
 
   function render(){
@@ -544,17 +550,21 @@ footer .fine{color:var(--slate);font-size:11.5px;margin-top:14px;line-height:1.6
     document.getElementById('rt').textContent = money(TAX);
     document.getElementById('r3').textContent = money(r.cm);
     document.getElementById('rp').textContent = '(' + comm + '%)';
+    document.getElementById('r3b').textContent = money(r.bac);
+    document.getElementById('barow').style.display = comm === 3 ? '' : 'none';
+    document.getElementById('c3ba').textContent = baPct();
     document.getElementById('r4').textContent = money(r.total);
     document.getElementById('rnet').textContent = money(r.net);
     document.getElementById('rwalk').textContent = money(r.net - payoff);
-    [1,4,6].forEach(function(c){
+    [1,4,3].forEach(function(c){
       var s = calc(p, c);
-      document.getElementById('c'+c+'c').textContent = money(s.cm);
+      document.getElementById('c'+c+'c').textContent = money(s.cm + s.bac);
       document.getElementById('c'+c+'n').textContent = money(s.net);
       document.getElementById('c'+c).classList.toggle('star', c === comm);
     });
   }
 
+  document.getElementById('ba').addEventListener('input', render);
   document.querySelectorAll('.ctab').forEach(function(t){
     t.addEventListener('click', function(){
       document.querySelectorAll('.ctab').forEach(function(x){ x.classList.remove('on'); });
