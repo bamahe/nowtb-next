@@ -3963,3 +3963,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 120 — 2026-11-30
+
+**Posts improved (10 total):**
+
+1. **waterfront-homes-odessa-guide** — metaTitle: "Waterfront Homes in Odessa FL: Pricing and Flood Zones" (54 chars). Added: metaDescription (148 chars); h1 "Waterfront Homes in Odessa FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected into content; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+2. **new-construction-odessa-guide** — metaTitle: "New Construction Homes in Odessa FL: 2026 Builder Guide" (55 chars). Added: metaDescription (151 chars); h1 "New Construction Homes in Odessa FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+3. **luxury-homes-odessa-guide** — metaTitle: "Luxury Homes in Odessa FL: What Your Money Gets You" (51 chars). Added: metaDescription (138 chars); h1 "Luxury Homes in Odessa FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+4. **waterfront-homes-trinity-guide** — metaTitle: "Waterfront Homes in Trinity FL: Pricing and Flood Zones" (55 chars). Added: metaDescription (152 chars); h1 "Waterfront Homes in Trinity FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+5. **new-construction-trinity-guide** — metaTitle: "New Construction Homes in Trinity FL: 2026 Builder Guide" (56 chars). Added: metaDescription (140 chars); h1 "New Construction Homes in Trinity FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+6. **luxury-homes-trinity-guide** — metaTitle: "Luxury Homes in Trinity FL: What Your Money Gets You" (52 chars). Added: metaDescription (150 chars); h1 "Luxury Homes in Trinity FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+7. **waterfront-homes-land-o-lakes-guide** — metaTitle: "Waterfront Homes in Land O Lakes FL: Pricing & Flood Zones" (58 chars). Added: metaDescription (146 chars); h1 "Waterfront Homes in Land O Lakes FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+8. **new-construction-land-o-lakes-guide** — metaTitle: "New Construction Homes in Land O Lakes FL: 2026 Guide" (53 chars). Added: metaDescription (147 chars); h1 "New Construction Homes in Land O Lakes FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+9. **luxury-homes-land-o-lakes-guide** — metaTitle: "Luxury Homes in Land O Lakes FL: What Your Money Gets You" (57 chars). Added: metaDescription (138 chars); h1 "Luxury Homes in Land O Lakes FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+10. **waterfront-homes-wesley-chapel-guide** — metaTitle: "Waterfront Homes in Wesley Chapel FL: Pricing 2026" (50 chars). Added: metaDescription (139 chars); h1 "Waterfront Homes in Wesley Chapel FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-29.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `package-lock.json`, `AUDIT-LOG.md`
+**Git commit:** a6dbabe — pushed to `origin/main`
