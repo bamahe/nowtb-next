@@ -14,8 +14,8 @@
 // more, because the cost is now per-interval instead of per-visitor.
 //
 // MLS COMPLIANCE: Stellar's IDX rules require displayed data to stay fresh.
-// The cron runs once a day and every row carries fetched_at, so stale rows can
-// be filtered out at read time rather than silently shown. Nothing is served if
+// The cron runs hourly and every row carries fetched_at, so stale rows can be
+// filtered out at read time rather than silently shown. Nothing is served if
 // it is older than MAX_AGE_HOURS.
 // =============================================================================
 
@@ -25,12 +25,15 @@ import type { Listing } from "@/lib/types";
 /**
  * Refuse to serve cached listings older than this. Keeps IDX display honest.
  *
- * The refresh cron runs once a day (Vercel's Hobby plan ignores sub-daily
- * schedules), so the window has to clear 24 hours plus slack for a late or
- * slow run. 26 hours means one skipped run shows stale-but-labeled inventory
- * instead of blanking every city page.
+ * The refresh cron runs hourly, which needs a Pro plan, Hobby silently refuses
+ * any sub-daily schedule. 12 hours tolerates a dozen consecutive failed runs
+ * before a page blanks, while still keeping displayed inventory same-day for
+ * Stellar's freshness rule.
+ *
+ * If this project ever drops back to Hobby, the schedule becomes daily and this
+ * MUST go to 26, or one late run blanks every city page.
  */
-const MAX_AGE_HOURS = 26;
+const MAX_AGE_HOURS = 12;
 
 /**
  * Read cached active listings covering any of the given ZIP codes.

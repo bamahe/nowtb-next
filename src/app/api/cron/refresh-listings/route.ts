@@ -1,7 +1,8 @@
 // =============================================================================
 // /api/cron/refresh-listings, keeps the server-side listing cache warm
 //
-// Runs once a day via Vercel Cron. Pulls active inventory for every ZIP the site
+// Runs hourly via Vercel Cron, which requires a Pro plan, Hobby silently
+// refuses sub-daily schedules. Pulls active inventory for every ZIP the site
 // serves and writes it to Supabase, so city pages can render real homes into
 // their HTML without calling Bridge on every visit.
 //
