@@ -10,7 +10,7 @@
     },
     {
       "path": "/api/cron/refresh-listings",
-      "schedule": "10 * * * *"
+      "schedule": "10 5 * * *"
     }
   ],
   "headers": [
