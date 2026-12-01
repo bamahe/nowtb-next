@@ -3993,3 +3993,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `package-lock.json`, `AUDIT-LOG.md`
 **Git commit:** a6dbabe — pushed to `origin/main`
+
+---
+
+## Batch 121 — 2026-12-01
+
+**Posts improved (10 total):**
+
+1. **new-construction-wesley-chapel-guide** — metaTitle: "New Construction Homes in Wesley Chapel FL: 2026 Guide" (54 chars). Added: metaDescription (139 chars); h1 "New Construction Homes in Wesley Chapel FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+2. **luxury-homes-wesley-chapel-guide** — metaTitle: "Luxury Homes in Wesley Chapel FL: What Your Money Gets You" (58 chars). Added: metaDescription (140 chars); h1 "Luxury Homes in Wesley Chapel FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+3. **waterfront-homes-kenneth-city-guide** — metaTitle: "Waterfront Homes in Kenneth City FL: Pricing & Flood Zones" (58 chars). Added: metaDescription (150 chars); h1 "Waterfront Homes in Kenneth City FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+4. **new-construction-kenneth-city-guide** — metaTitle: "New Construction Homes in Kenneth City FL: 2026 Guide" (53 chars). Added: metaDescription (137 chars); h1 "New Construction Homes in Kenneth City FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+5. **luxury-homes-kenneth-city-guide** — metaTitle: "Luxury Homes in Kenneth City FL: What Your Money Gets You" (57 chars). Added: metaDescription (148 chars); h1 "Luxury Homes in Kenneth City FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+6. **waterfront-homes-belleair-guide** — metaTitle: "Waterfront Homes in Belleair FL: Clearwater Harbor & Intracoastal" (66 chars). Added: metaDescription (133 chars); h1 "Waterfront Homes in Belleair FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+7. **new-construction-belleair-guide** — metaTitle: "New Construction Homes in Belleair FL: 2026 Builder Guide" (57 chars). Added: metaDescription (139 chars); h1 "New Construction Homes in Belleair FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+8. **luxury-homes-belleair-guide** — metaTitle: "Luxury Homes in Belleair FL: What Your Money Gets You" (53 chars). Added: metaDescription (142 chars); h1 "Luxury Homes in Belleair FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+9. **waterfront-homes-st-pete-beach-guide** — metaTitle: "Waterfront Homes in St. Pete Beach FL: Gulf & Bay Pricing 2026" (62 chars). Added: metaDescription (131 chars); h1 "Waterfront Homes in St. Pete Beach FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+10. **new-construction-st-pete-beach-guide** — metaTitle: "New Construction Homes in St. Pete Beach FL: 2026 Guide" (55 chars). Added: metaDescription (142 chars); h1 "New Construction Homes in St. Pete Beach FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-11-30.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** f988122 — pushed to `origin/main`
