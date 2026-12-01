@@ -13,10 +13,10 @@
 // no Bridge quota at all. Net result is FEWER Bridge calls than before, not
 // more, because the cost is now per-interval instead of per-visitor.
 //
-// MLS COMPLIANCE: Stellar's IDX rules require displayed data to stay fresh.
-// The cron runs once a day and every row carries fetched_at, so stale rows can
-// be filtered out at read time rather than silently shown. Nothing is served if
-// it is older than MAX_AGE_HOURS.
+// MLS COMPLIANCE: Stellar Article 19.11 requires IDX displays fed by MLS GRID
+// data to refresh at least once every twelve (12) hours. The refresh runs every
+// 6 hours and every row carries fetched_at, so stale rows get filtered out at
+// read time rather than silently shown. Nothing is served past MAX_AGE_HOURS.
 // =============================================================================
 
 import { createAdminClient } from "@/lib/supabase/server";
@@ -25,12 +25,17 @@ import type { Listing } from "@/lib/types";
 /**
  * Refuse to serve cached listings older than this. Keeps IDX display honest.
  *
- * The refresh cron runs once a day (Vercel's Hobby plan ignores sub-daily
- * schedules), so the window has to clear 24 hours plus slack for a late or
- * slow run. 26 hours means one skipped run shows stale-but-labeled inventory
- * instead of blanking every city page.
+ * HARD COMPLIANCE CEILING: Stellar MLS Rules & Regulations Article 19.11
+ * requires IDX displays fed by MLS GRID data to refresh "at least once every
+ * twelve (12) hours". Serving a row older than 12 hours is a rule violation,
+ * so this value must NEVER go above 12, whatever the refresh schedule is.
+ *
+ * The refresh runs every 6 hours via GitHub Actions
+ * (.github/workflows/refresh-listing-cache.yml), so one missed run still lands
+ * inside the window. An empty page is compliant, a stale page is not, so when
+ * those two trade off, blank wins.
  */
-const MAX_AGE_HOURS = 26;
+const MAX_AGE_HOURS = 12;
 
 /**
  * Read cached active listings covering any of the given ZIP codes.

@@ -1,9 +1,12 @@
 // =============================================================================
 // /api/cron/refresh-listings, keeps the server-side listing cache warm
 //
-// Runs once a day via Vercel Cron. Pulls active inventory for every ZIP the site
-// serves and writes it to Supabase, so city pages can render real homes into
-// their HTML without calling Bridge on every visit.
+// Driven every 6 hours by .github/workflows/refresh-listing-cache.yml, because
+// Vercel's Hobby plan silently refuses sub-daily crons and Stellar Article 19.11
+// requires a refresh at least every 12 hours. The vercel.json daily cron stays
+// on as a backstop. Pulls active inventory for every ZIP the site serves and
+// writes it to Supabase, so city pages can render real homes into their HTML
+// without calling Bridge on every visit.
 //
 // Bridge cost is fixed per run regardless of traffic. The old client-side
 // approach cost one call per visitor, so this is a reduction, not an increase.

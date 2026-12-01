@@ -1,0 +1,82 @@
+# Refresh Listing Cache — keeps the Supabase listing_cache inside Stellar's
+# 12-hour IDX freshness window (Rules & Regulations Article 19.11).
+#
+# WHY THIS EXISTS INSTEAD OF A VERCEL CRON
+# Vercel's Hobby plan silently refuses any cron that runs more than once a day.
+# The schedule still shows up in `vercel crons ls` and deployments still read
+# READY, so the failure is invisible — /api/cron/refresh-listings went 108 days
+# without firing once and every city page server-rendered zero listings.
+#
+# A daily refresh cannot satisfy Article 19.11's 12-hour rule, so the refresh
+# had to move off Vercel Cron. GitHub Actions has no sub-daily restriction and
+# is free on this repo. The Vercel daily cron stays in vercel.json as a backstop.
+#
+# This job FAILS LOUDLY on a bad response. That is the entire point: the
+# original bug survived for months because nothing ever reported an error.
+name: Refresh Listing Cache
+
+on:
+  schedule:
+    # Every 6 hours. Deliberately well inside the 12-hour rule, because GitHub
+    # delays scheduled runs under load and we must tolerate a late or skipped
+    # run without breaching compliance.
+    - cron: '10 */6 * * *'
+  workflow_dispatch: # Manual "Run workflow" button, also warms a cold cache
+
+# Never let two sweeps hit the Bridge API at the same time.
+concurrency:
+  group: refresh-listing-cache
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Trigger listing refresh
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          set -uo pipefail
+
+          if [ -z "${CRON_SECRET}" ]; then
+            echo "::error::CRON_SECRET repo secret is not set. The endpoint will 401."
+            exit 1
+          fi
+
+          # The sweep walks ~196 ZIPs and takes about 2m15s, so allow the
+          # route's full 5-minute maxDuration plus connection overhead.
+          code=$(curl -sS \
+            --max-time 330 \
+            --retry 2 --retry-delay 15 --retry-connrefused \
+            -o response.json \
+            -w '%{http_code}' \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            https://nowtb.com/api/cron/refresh-listings) || {
+              echo "::error::curl failed to reach the refresh endpoint"
+              exit 1
+            }
+
+          echo "HTTP ${code}"
+          cat response.json || true
+          echo
+
+          if [ "${code}" != "200" ]; then
+            echo "::error::Refresh endpoint returned HTTP ${code}, cache not updated"
+            exit 1
+          fi
+
+          # A 200 with zero listings written means Bridge returned nothing for
+          # every ZIP. That still leaves the cache empty, so treat it as failure
+          # rather than a green check.
+          written=$(python3 -c "import json;print(json.load(open('response.json')).get('listingsWritten',0))" 2>/dev/null || echo 0)
+          failed=$(python3 -c "import json;print(json.load(open('response.json')).get('zipsFailed',0))" 2>/dev/null || echo 0)
+
+          echo "Listings written: ${written} | ZIPs failed: ${failed}"
+
+          if [ "${written}" -eq 0 ]; then
+            echo "::error::Endpoint returned 200 but wrote 0 listings, cache is still cold"
+            exit 1
+          fi
+
+          echo "Listing cache refreshed successfully."
