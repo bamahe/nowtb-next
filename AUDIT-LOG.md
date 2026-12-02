@@ -4023,3 +4023,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** f988122 — pushed to `origin/main`
+
+---
+
+## Batch 122 — 2026-12-02
+
+**Posts improved (10 total):**
+
+1. **luxury-homes-st-pete-beach-guide** — metaTitle: "Luxury Homes in St. Pete Beach FL: What Your Money Gets You" (59 chars). Added: metaDescription (151 chars); h1 "Luxury Homes in St. Pete Beach FL: What Your Budget Gets You in 2026"; H1 injected into content; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+2. **waterfront-homes-gulfport-guide** — metaTitle: "Waterfront Homes in Gulfport FL: Pricing & Flood Zones" (54 chars). Added: metaDescription (155 chars); h1 "Waterfront Homes in Gulfport FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+3. **new-construction-gulfport-guide** — metaTitle: "New Construction Homes in Gulfport FL: 2026 Builder Guide" (57 chars). Added: metaDescription (149 chars); h1 "New Construction Homes in Gulfport FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+4. **luxury-homes-gulfport-guide** — metaTitle: "Luxury Homes in Gulfport FL: What Your Money Gets You" (53 chars). Added: metaDescription (159 chars); h1 "Luxury Homes in Gulfport FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+5. **waterfront-homes-treasure-island-guide** — metaTitle: "Waterfront Homes in Treasure Island FL: Pricing 2026" (52 chars). Added: metaDescription (151 chars); h1 "Waterfront Homes in Treasure Island FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+6. **new-construction-treasure-island-guide** — metaTitle: "New Construction in Treasure Island FL: 2026 Builder Guide" (58 chars). Added: metaDescription (148 chars); h1 "New Construction Homes in Treasure Island FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+7. **luxury-homes-treasure-island-guide** — metaTitle: "Luxury Homes in Treasure Island FL: What Your Money Gets You" (60 chars). Added: metaDescription (147 chars); h1 "Luxury Homes in Treasure Island FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+8. **waterfront-homes-madeira-beach-guide** — metaTitle: "Waterfront Homes in Madeira Beach FL: Pricing & Flood Zones" (59 chars). Added: metaDescription (152 chars); h1 "Waterfront Homes in Madeira Beach FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+9. **new-construction-madeira-beach-guide** — metaTitle: "New Construction Homes in Madeira Beach FL: 2026 Guide" (54 chars). Added: metaDescription (148 chars); h1 "New Construction Homes in Madeira Beach FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+10. **luxury-homes-madeira-beach-guide** — metaTitle: "Luxury Homes in Madeira Beach FL: What Your Money Gets You" (58 chars). Added: metaDescription (146 chars); h1 "Luxury Homes in Madeira Beach FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-01.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** bfcca4a — pushed to `origin/main`
