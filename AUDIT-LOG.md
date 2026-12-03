@@ -4053,3 +4053,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** bfcca4a — pushed to `origin/main`
+
+---
+
+## Batch 123 — 2026-12-03
+
+**Posts improved (10 total):**
+
+1. **trusted-auto-mechanic-tampa** — metaTitle: "Best Auto Mechanic Near Tampa Bay: Why I Trust Auto Rx" (54 chars). Added: BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+2. **tampa-dining-guide-locals-recommend** — metaTitle: "Where Tampa Locals Eat: Best Restaurants 2026 Guide" (51 chars). Added: BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+3. **guide-to-living-in-tarpon-springs-fl** — metaTitle: "Living in Tarpon Springs FL: 2026 Guide | Barrett Henry" (55 chars). Added: metaDescription (148 chars); h1 "Living in Tarpon Springs, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+4. **guide-to-living-in-palm-harbor-fl** — metaTitle: "Living in Palm Harbor FL: 2026 Honest Guide | Barrett Henry" (59 chars). Added: metaDescription (148 chars); h1 "Living in Palm Harbor, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+5. **guide-to-living-in-oldsmar-fl** — metaTitle: "Living in Oldsmar FL: 2026 Honest Guide | Barrett Henry" (55 chars). Added: metaDescription (146 chars); h1 "Living in Oldsmar, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+6. **guide-to-living-in-safety-harbor-fl** — metaTitle: "Living in Safety Harbor FL: 2026 Guide | Barrett Henry" (54 chars). Added: metaDescription (146 chars); h1 "Living in Safety Harbor, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+7. **guide-to-living-in-dunedin-fl** — metaTitle: "Living in Dunedin FL: 2026 Honest Guide | Barrett Henry" (55 chars). Added: metaDescription (148 chars); h1 "Living in Dunedin, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+8. **guide-to-living-in-seminole-fl** — metaTitle: "Living in Seminole FL: 2026 Honest Guide | Barrett Henry" (56 chars). Added: metaDescription (147 chars); h1 "Living in Seminole, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+9. **luxury-homes-st-petersburg-guide** — metaTitle: "Luxury Homes in St. Petersburg FL: 2026 Buyer Guide" (51 chars). Added: metaDescription (143 chars); h1 "Luxury Homes in St. Petersburg FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+10. **guide-to-living-in-thonotosassa-fl** — metaTitle: "Living in Thonotosassa FL: 2026 Guide | Barrett Henry" (53 chars). Added: metaDescription (127 chars); h1 "Living in Thonotosassa, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-02.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+(SEO Batch 123: add schema + meta to 10 living guide and dining posts)
