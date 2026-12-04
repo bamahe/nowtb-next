@@ -4083,3 +4083,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 (SEO Batch 123: add schema + meta to 10 living guide and dining posts)
+
+---
+
+## Batch 124 — 2026-12-04
+
+**Posts improved (10 total):**
+
+1. **waterfront-homes-indian-rocks-beach-guide** — metaTitle: "Waterfront Homes in Indian Rocks Beach FL: Pricing 2026" (55 chars). Added: metaDescription (157 chars); h1 "Waterfront Homes in Indian Rocks Beach FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+2. **new-construction-indian-rocks-beach-guide** — metaTitle: "New Construction Homes in Indian Rocks Beach FL: 2026 Guide" (59 chars). Added: metaDescription (155 chars); h1 "New Construction Homes in Indian Rocks Beach FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+3. **luxury-homes-indian-rocks-beach-guide** — metaTitle: "Luxury Homes in Indian Rocks Beach FL: What Your Money Gets You" (62 chars). Added: metaDescription (158 chars); h1 "Luxury Homes in Indian Rocks Beach FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+4. **waterfront-homes-pinellas-park-guide** — metaTitle: "Waterfront Homes in Pinellas Park FL: Pricing & Flood Zones" (58 chars). Added: metaDescription (146 chars); h1 "Waterfront Homes in Pinellas Park FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+5. **new-construction-pinellas-park-guide** — metaTitle: "New Construction Homes in Pinellas Park FL: 2026 Guide" (54 chars). Added: metaDescription (146 chars); h1 "New Construction Homes in Pinellas Park FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+6. **luxury-homes-pinellas-park-guide** — metaTitle: "Luxury Homes in Pinellas Park FL: What Your Money Gets You" (57 chars). Added: metaDescription (146 chars); h1 "Luxury Homes in Pinellas Park FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+7. **waterfront-homes-palm-harbor-guide** — metaTitle: "Waterfront Homes in Palm Harbor FL: Pricing & Flood Zones" (57 chars). Added: metaDescription (148 chars); h1 "Waterfront Homes in Palm Harbor FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+8. **new-construction-palm-harbor-guide** — metaTitle: "New Construction Homes in Palm Harbor FL: 2026 Guide" (52 chars). Added: metaDescription (147 chars); h1 "New Construction Homes in Palm Harbor FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+9. **luxury-homes-palm-harbor-guide** — metaTitle: "Luxury Homes in Palm Harbor FL: What Your Money Gets You" (56 chars). Added: metaDescription (155 chars); h1 "Luxury Homes in Palm Harbor FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+10. **waterfront-homes-oldsmar-guide** — metaTitle: "Waterfront Homes in Oldsmar FL: Pricing & Flood Zones 2026" (58 chars). Added: metaDescription (146 chars); h1 "Waterfront Homes in Oldsmar FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-03.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** b8a3d63 — pushed to `origin/main`
