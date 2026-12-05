@@ -4113,3 +4113,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** b8a3d63 — pushed to `origin/main`
+
+---
+
+## Batch 125 — 2026-12-05
+
+**Posts improved (10 total):**
+
+1. **new-construction-oldsmar-guide** — metaTitle: "New Construction Homes in Oldsmar FL: 2026 Guide" (48 chars). Added: metaDescription (148 chars); h1 "New Construction Homes in Oldsmar FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+2. **luxury-homes-oldsmar-guide** — metaTitle: "Luxury Homes in Oldsmar FL: What Your Money Gets You" (52 chars). Added: metaDescription (146 chars); h1 "Luxury Homes in Oldsmar FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+3. **waterfront-homes-safety-harbor-guide** — metaTitle: "Waterfront Homes in Safety Harbor FL: Pricing 2026" (50 chars). Added: metaDescription (155 chars); h1 "Waterfront Homes in Safety Harbor FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+4. **new-construction-safety-harbor-guide** — metaTitle: "New Construction Homes in Safety Harbor FL: 2026 Guide" (54 chars). Added: metaDescription (139 chars); h1 "New Construction Homes in Safety Harbor FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+5. **luxury-homes-safety-harbor-guide** — metaTitle: "Luxury Homes in Safety Harbor FL: What Your Budget Gets You" (59 chars). Added: metaDescription (150 chars); h1 "Luxury Homes in Safety Harbor FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+6. **waterfront-homes-dunedin-guide** — metaTitle: "Waterfront Homes in Dunedin FL: Pricing & Flood Zones" (53 chars). Added: metaDescription (145 chars); h1 "Waterfront Homes in Dunedin FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+7. **new-construction-dunedin-guide** — metaTitle: "New Construction Homes in Dunedin FL: 2026 Guide" (48 chars). Added: metaDescription (161 chars); h1 "New Construction Homes in Dunedin FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+8. **luxury-homes-dunedin-guide** — metaTitle: "Luxury Homes in Dunedin FL: What Your Money Gets You" (52 chars). Added: metaDescription (139 chars); h1 "Luxury Homes in Dunedin FL: What Your Budget Gets You in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+9. **waterfront-homes-seminole-guide** — metaTitle: "Waterfront Homes in Seminole FL: Pricing & Flood Zones" (54 chars). Added: metaDescription (152 chars); h1 "Waterfront Homes in Seminole FL: What Buyers Need to Know About Pricing and Flood Zones"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+10. **new-construction-seminole-guide** — metaTitle: "New Construction Homes in Seminole FL: 2026 Guide" (49 chars). Added: metaDescription (161 chars); h1 "New Construction Homes in Seminole FL: Builders, Communities, and What to Expect"; H1 injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-04.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** 5d1e721 — pushed to `origin/main`
