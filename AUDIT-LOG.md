@@ -4143,3 +4143,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** 5d1e721 — pushed to `origin/main`
+
+---
+
+## Batch 126 — 2026-12-06
+
+**Posts improved (10 total):**
+
+1. **guide-to-living-in-gibsonton-fl** — metaTitle: "Living in Gibsonton FL: 2026 Honest Guide | Barrett Henry" (57 chars). Added: metaDescription (151 chars); h1 "Living in Gibsonton, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+2. **military-relocation-tampa-macdill-guide** — metaTitle: "Military Relocation Tampa & MacDill AFB: 2026 Guide" (51 chars). Added: metaDescription (163 chars); h1 "Military Relocation to Tampa Bay and MacDill AFB: A Guide for Service Members"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+3. **moving-to-tampa-bay-cost-of-living-guide** — metaTitle: "Moving to Tampa Bay: Cost of Living Guide 2026" (46 chars). Added: metaDescription (167 chars); h1 "Moving to Tampa Bay: What It Actually Costs and Where to Live in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+4. **va-home-loans-tampa-bay-guide** — metaTitle: "VA Home Loans in Tampa Bay FL: 2026 Buyer Guide" (47 chars). Added: metaDescription (167 chars); h1 "VA Home Loans in Tampa Bay FL: How Veterans Buy Homes in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+5. **manatee-county-real-estate-guide** — metaTitle: "Manatee County Real Estate Guide 2026 | Barrett Henry" (53 chars). Added: metaDescription (149 chars); h1 "Manatee County Real Estate: What Buyers and Sellers Need to Know in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+6. **guide-to-living-in-land-o-lakes-fl** — metaTitle: "Living in Land O Lakes FL: 2026 Honest Guide | Barrett Henry" (60 chars). Added: metaDescription (154 chars); h1 "Living in Land O' Lakes, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+7. **guide-to-living-in-wesley-chapel-fl** — metaTitle: "Living in Wesley Chapel FL: 2026 Honest Guide | Barrett Henry" (61 chars). Added: metaDescription (148 chars); h1 "Living in Wesley Chapel, FL: What You Need to Know Before You Move"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+8. **pasco-county-real-estate-guide** — metaTitle: "Pasco County Real Estate Guide 2026 | Barrett Henry" (51 chars). Added: metaDescription (155 chars); h1 "Pasco County Real Estate: What Buyers and Sellers Need to Know in 2026"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+9. **buying-home-wimauma-guide** — metaTitle: "Buying a Home in Wimauma FL: 2026 Guide | Barrett Henry" (55 chars). Added: metaDescription (166 chars); h1 "Your Complete Guide to Buying a Home in Wimauma, FL"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+10. **buying-home-westchase-guide** — metaTitle: "Buying a Home in Westchase FL: 2026 Guide | Barrett Henry" (57 chars). Added: metaDescription (161 chars); h1 "Your Complete Guide to Buying a Home in Westchase, FL"; H1 injected; BreadcrumbList + Article + FAQPage schemas added; updatedAt 2026-12-05.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** c0c4bbf — pushed to `origin/main`
