@@ -4173,3 +4173,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** c0c4bbf — pushed to `origin/main`
+
+---
+
+## Batch 127 — 2026-12-07
+
+**Posts improved (10 total):**
+
+1. **clearwater-homes-under-400k** — metaTitle: "Clearwater FL Homes Under $400K: 2026 Buyer Guide" (49 chars). Added: metaDescription (148 chars); h1 "Clearwater FL Homes Under $400,000: Neighborhoods to Know in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+2. **lakeland-homes-under-300k** — metaTitle: "Lakeland FL Homes Under $300K: 2026 Buyer Guide" (47 chars). Added: metaDescription (151 chars); h1 "Lakeland FL Homes Under $300,000: Where Your Dollar Goes the Furthest"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+3. **spring-hill-homes-under-300k** — metaTitle: "Spring Hill FL Homes Under $300K: 2026 Buyer Guide" (50 chars). Added: metaDescription (148 chars); h1 "Spring Hill FL Homes Under $300,000: Hernando County Value in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+4. **bradenton-homes-under-400k** — metaTitle: "Bradenton FL Homes Under $400K: 2026 Buyer Guide" (48 chars). Added: metaDescription (144 chars); h1 "Bradenton FL Homes Under $400,000: Manatee County Value in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+5. **tampa-homes-under-400k** — metaTitle: "Tampa FL Homes Under $400K: Neighborhoods With Value" (52 chars). Added: metaDescription (146 chars); h1 "Tampa FL Homes Under $400,000: Neighborhoods With Real Value in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+6. **plant-city-homes-under-350k** — metaTitle: "Plant City FL Homes Under $350K: 2026 Buyer Guide" (49 chars). Added: metaDescription (156 chars); h1 "Plant City FL Homes Under $350,000: Small-Town Living Near Tampa in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+7. **wesley-chapel-homes-under-500k** — metaTitle: "Wesley Chapel FL Homes Under $500K: 2026 Guide" (46 chars). Added: metaDescription (144 chars); h1 "Wesley Chapel FL Homes Under $500,000: Top Communities and Buyer Tips"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+8. **st-petersburg-homes-under-500k** — metaTitle: "St. Petersburg FL Homes Under $500K: 2026 Guide" (47 chars). Added: metaDescription (148 chars); h1 "St. Petersburg FL Homes Under $500,000: Neighborhoods With the Best Value"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+9. **is-south-pasadena-fl-good-place-to-live** — metaTitle: "Is South Pasadena FL a Good Place to Live? 2026" (47 chars). Added: metaDescription (163 chars); h1 "Is South Pasadena, FL a Good Place to Live? An Honest Look for 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+10. **town-n-country-fl-new-construction** — metaTitle already present. Added: BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-06.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** e65b20e — pushed to `origin/main`
