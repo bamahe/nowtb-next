@@ -116,8 +116,11 @@ export async function GET(request: Request) {
     const anthropic = new Anthropic({ apiKey: ANTHROPIC_KEY });
 
     const response = await anthropic.messages.create({
-      model: "claude-sonnet-4-20250514",
-      max_tokens: 4000,
+      model: "claude-sonnet-5-5",
+      // Sonnet 5.5 always thinks (thinking cannot be disabled) and thinking
+      // tokens share this budget. An 800-1200 word post needs ~4000 on its
+      // own, so 4000 total truncated it mid-article.
+      max_tokens: 8192,
       messages: [
         {
           role: "user",

@@ -150,8 +150,13 @@ export async function POST(req: NextRequest) {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1024,
+        model: "claude-sonnet-5-5",
+        // Sonnet 5.5 always thinks and thinking tokens share max_tokens, so
+        // 1024 got consumed before any reply was written. effort "low" also
+        // keeps time-to-first-token under a second (it is ~13s at default
+        // effort, which reads as a broken widget to a visitor).
+        max_tokens: 4096,
+        output_config: { effort: "low" },
         system: SYSTEM_PROMPT,
         messages,
         stream: true,
