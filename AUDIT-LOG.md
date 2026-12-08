@@ -4203,3 +4203,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** e65b20e — pushed to `origin/main`
+
+---
+
+## Batch 128 — 2026-12-08
+
+**Posts improved (10 total):**
+
+1. **buying-home-town-n-country-guide** — metaTitle: "Buying a Home in Town 'n' Country FL: 2026 Guide" (48 chars). Added: metaDescription (153 chars); h1 "Your Complete Guide to Buying a Home in Town 'n' Country, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+2. **buying-home-temple-terrace-guide** — metaTitle: "Buying a Home in Temple Terrace FL: 2026 Guide" (46 chars). Added: metaDescription (155 chars); h1 "Your Complete Guide to Buying a Home in Temple Terrace, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+3. **buying-home-sun-city-center-guide** — metaTitle: "Buying a Home in Sun City Center FL: 2026 Guide" (47 chars). Added: metaDescription (155 chars); h1 "Your Complete Guide to Buying a Home in Sun City Center, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+4. **buying-home-ruskin-guide** — metaTitle: "Buying a Home in Ruskin FL: 2026 Buyer Guide" (44 chars). Added: metaDescription (154 chars); h1 "Your Complete Guide to Buying a Home in Ruskin, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+5. **buying-home-lutz-guide** — metaTitle: "Buying a Home in Lutz FL: 2026 Buyer Guide" (42 chars). Added: metaDescription (145 chars); h1 "Your Complete Guide to Buying a Home in Lutz, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+6. **buying-home-carrollwood-guide** — metaTitle: "Buying a Home in Carrollwood FL: 2026 Buyer Guide" (49 chars). Added: metaDescription (154 chars); h1 "Your Complete Guide to Buying a Home in Carrollwood, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+7. **buying-home-plant-city-guide** — metaTitle: "Buying a Home in Plant City FL: 2026 Buyer Guide" (48 chars). Added: metaDescription (151 chars); h1 "Your Complete Guide to Buying a Home in Plant City, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+8. **buying-home-lithia-guide** — metaTitle: "Buying a Home in Lithia FL: 2026 Buyer Guide" (44 chars). Added: metaDescription (158 chars); h1 "Your Complete Guide to Buying a Home in Lithia, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+9. **buying-home-seffner-guide** — metaTitle: "Buying a Home in Seffner FL: 2026 Buyer Guide" (45 chars). Added: metaDescription (158 chars); h1 "Your Complete Guide to Buying a Home in Seffner, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+10. **buying-home-riverview-guide** — metaTitle: "Buying a Home in Riverview FL: 2026 Buyer Guide" (47 chars). Added: metaDescription (160 chars); h1 "Your Complete Guide to Buying a Home in Riverview, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-07.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** 2071e76 — pushed to `origin/main`
