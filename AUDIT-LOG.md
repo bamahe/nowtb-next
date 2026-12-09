@@ -4233,3 +4233,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** 2071e76 — pushed to `origin/main`
+
+---
+
+## Batch 129 — 2026-12-09
+
+**Posts improved (10 total):**
+
+1. **buying-home-apollo-beach-guide** — metaTitle: "Buying a Home in Apollo Beach FL: 2026 Buyer Guide" (50 chars). Added: metaDescription (148 chars); h1 "Your Complete Guide to Buying a Home in Apollo Beach, FL"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-08.
+
+2. **buying-home-valrico-guide** — metaTitle: "Buying a Home in Valrico FL: 2026 Buyer Guide" (45 chars). Added: metaDescription (142 chars); h1 "Your Complete Guide to Buying a Home in Valrico, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-08.
+
+3. **buying-home-brandon-guide** — metaTitle: "Buying a Home in Brandon FL: 2026 Complete Guide" (48 chars). Added: metaDescription (161 chars); h1 "Your Complete Guide to Buying a Home in Brandon, FL"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-08.
+
+4. **buying-home-tampa-guide** — metaTitle: "Buying a Home in Tampa FL: 2026 Complete Buyer Guide" (52 chars). Added: metaDescription (155 chars); h1 "Your Complete Guide to Buying a Home in Tampa, FL"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-08.
+
+5. **guide-to-living-in-bradenton-fl** — metaTitle: "Living in Bradenton FL: 2026 Honest Guide | Barrett Henry" (57 chars). Added: metaDescription (152 chars); h1 "Living in Bradenton, FL: What You Need to Know Before You Move"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-08.
+
+6. **guide-to-living-in-lakewood-ranch-fl** — metaTitle: "Living in Lakewood Ranch FL: 2026 Honest Guide" (46 chars). Added: metaDescription (153 chars); h1 "Living in Lakewood Ranch, FL: What You Need to Know Before You Move"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-08.
+
+7. **guide-to-living-in-parrish-fl** — metaTitle: "Living in Parrish FL: 2026 Honest Guide | Barrett Henry" (55 chars). Added: metaDescription (151 chars); h1 "Living in Parrish, FL: What You Need to Know Before You Move"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-08.
+
+8. **guide-to-living-in-winter-haven-fl** — metaTitle: "Living in Winter Haven FL: 2026 Honest Guide | Barrett Henry" (60 chars). Added: metaDescription (143 chars); h1 "Living in Winter Haven, FL: What You Need to Know Before You Move"; H1 div injected; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-08.
+
+9. **hillsborough-county-real-estate-guide** — metaTitle: "Hillsborough County Real Estate Guide 2026 | Barrett Henry" (58 chars). Added: metaDescription (153 chars); h1 "Hillsborough County Real Estate: What Buyers and Sellers Need to Know in 2026"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-08.
+
+10. **pinellas-county-real-estate-guide** — metaTitle: "Pinellas County Real Estate Guide 2026 | Barrett Henry" (54 chars). Added: metaDescription (156 chars); h1 "Pinellas County Real Estate: What Buyers and Sellers Need to Know in 2026"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-08.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** b577a2f — pushed to `origin/main`
