@@ -4263,3 +4263,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** b577a2f — pushed to `origin/main`
+
+---
+
+## Batch 130 — 2026-12-10
+
+**Posts improved (10 total):**
+
+1. **luxury-homes-seminole-guide** — metaTitle: "Luxury Homes in Seminole FL: 2026 Buyer Guide" (45 chars). Added: metaDescription (154 chars); h1 "Luxury Living in Seminole, FL: What Your Money Gets You in 2026"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+2. **waterfront-homes-largo-guide** — metaTitle: "Waterfront Homes in Largo FL: Pricing & Flood Zones" (51 chars). Added: metaDescription (147 chars); h1 "Waterfront Homes in Largo, FL: Pricing and Flood Zones Explained"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+3. **new-construction-largo-guide** — metaTitle: "New Construction Homes in Largo FL: 2026 Buyer Guide" (52 chars). Added: metaDescription (153 chars); h1 "New Construction Homes in Largo, FL: Builders and Communities in 2026"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+4. **luxury-homes-largo-guide** — metaTitle: "Luxury Homes in Largo FL: 2026 Buyer Guide" (42 chars). Added: metaDescription (156 chars); h1 "Luxury Living in Largo, FL: What Your Money Gets You in 2026"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+5. **waterfront-homes-clearwater-guide** — metaTitle: "Waterfront Homes in Clearwater FL: 2026 Buyer Guide" (51 chars). Added: metaDescription (155 chars); h1 "Waterfront Homes in Clearwater, FL: Pricing and Flood Zones Explained"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+6. **new-construction-clearwater-guide** — metaTitle: "New Construction Homes in Clearwater FL: 2026 Guide" (51 chars). Added: metaDescription (159 chars); h1 "New Construction Homes in Clearwater, FL: Builders and Communities in 2026"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+7. **luxury-homes-clearwater-guide** — metaTitle: "Luxury Homes in Clearwater FL: 2026 Buyer Guide" (47 chars). Added: metaDescription (156 chars); h1 "Luxury Living in Clearwater, FL: What Your Money Gets You in 2026"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+8. **waterfront-homes-st-petersburg-guide** — metaTitle: "Waterfront Homes in St. Petersburg FL: 2026 Guide" (49 chars). Added: metaDescription (152 chars); h1 "Waterfront Homes in St. Petersburg, FL: Pricing and Flood Zones Explained"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+9. **new-construction-st-petersburg-guide** — metaTitle: "New Construction in St. Petersburg FL: 2026 Guide" (49 chars). Added: metaDescription (155 chars); h1 "New Construction Homes in St. Petersburg, FL: Builders and Communities in 2026"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+10. **waterfront-homes-dover-guide** — metaTitle: "Waterfront Homes in Dover FL: Pricing & Flood Zones" (51 chars). Added: metaDescription (156 chars); h1 "Waterfront Homes in Dover, FL: Pricing and Flood Zones Explained"; H1 div injected; BreadcrumbList + Article schemas added; fixed FAQPage schema; updatedAt 2026-12-09.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** 99d7049 — pushed to `origin/main`
