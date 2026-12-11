@@ -4293,3 +4293,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** 99d7049 — pushed to `origin/main`
+
+---
+
+## Batch 131 — 2026-12-11
+
+**Posts improved (10 total):**
+
+1. **westchase-tampa-fl** — metaTitle: "Westchase FL: Location, Homes & Community Guide 2026" (52 chars). Added: metaDescription (152 chars); h1 "Where Is Westchase, FL? Location, Neighborhoods, and Home Prices"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+2. **westchase-fl-cost-of-living** — metaTitle: "Cost of Living in Westchase FL: 2026 Breakdown" (46 chars). Added: metaDescription (142 chars); h1 "What Does It Actually Cost to Live in Westchase, FL?"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+3. **westchase-fl-community-guide** — metaTitle: "Westchase FL Community Guide: Tampa's Top Suburb 2026" (53 chars). Added: metaDescription (155 chars); h1 "Westchase, FL: The Complete Community Guide for 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+4. **why-move-to-brandon-fl** — metaTitle: "Why Move to Brandon FL? 10 Honest Reasons for 2026" (50 chars). Added: metaDescription (155 chars); h1 "Why Move to Brandon, FL? 10 Reasons This Tampa Suburb Makes Sense"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+5. **wesley-chapel-fl-homes-for-sale-guide** — metaTitle: "Wesley Chapel FL Homes for Sale: 2026 Buyer Guide" (49 chars). Added: metaDescription (155 chars); h1 "Wesley Chapel FL Homes for Sale: What Buyers Need to Know in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+6. **wesley-chapel-fl-community-guide** — metaTitle: "Wesley Chapel FL Community Guide: Is It Right for You?" (54 chars). Added: metaDescription (154 chars); h1 "Wesley Chapel, FL: The Complete Community Guide for 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+7. **zephyrhills-fl-real-estate-guide** — metaTitle: "Zephyrhills FL Real Estate: 2026 Buyer & Seller Guide" (53 chars). Added: metaDescription (160 chars); h1 "Zephyrhills FL Real Estate: What Buyers and Sellers Need to Know in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+8. **zephyrhills-fl-homes-for-sale-guide** — metaTitle: "Zephyrhills FL Homes for Sale: 2026 Buyer Guide" (47 chars). Added: metaDescription (155 chars); h1 "Zephyrhills FL Homes for Sale: What Buyers Need to Know in 2026"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+9. **wimauma-fl-property-taxes** — metaTitle: "Wimauma FL Property Taxes: CDD Fees & Millage Rates" (51 chars). Added: metaDescription (157 chars); h1 "Wimauma FL Property Taxes: What to Budget for CDD Fees and Millage Rates"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+10. **wellen-park-downtown-opens-north-port-transformation** — metaTitle: "Wellen Park FL: Homes, Builders & Downtown Guide 2026" (53 chars). Added: metaDescription (163 chars); h1 "Wellen Park, FL: Complete Guide to Homes, Builders, and Downtown Wellen"; BreadcrumbList + Article + FAQPage schemas; updatedAt 2026-12-10.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** pending — pushed to `origin/main`
