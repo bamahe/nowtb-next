@@ -4323,3 +4323,32 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** 188b983 — pushed to `origin/main`
+
+---
+
+## Batch 132 — 2026-12-12
+
+**Posts improved (10 total):**
+
+1. **valrico-55-plus-communities** — metaTitle: "Valrico FL 55+ Communities: Active Adult Living Guide 2026" (58 chars). Added: H1 div injection; all schemas already present (BreadcrumbList + Article + FAQPage); updatedAt 2026-12-11.
+
+2. **guide-to-living-in-new-port-richey-fl** — metaTitle: "Living in New Port Richey FL: Resident Guide 2026" (49 chars). Added: H1 div injection; all schemas already present (BreadcrumbList + Article + FAQPage); updatedAt 2026-12-11.
+
+3. **guide-to-living-in-odessa-fl** — metaTitle: "Living in Odessa FL: Complete Resident Guide 2026" (49 chars). Added: H1 div injection; all schemas already present (BreadcrumbList + Article + FAQPage); updatedAt 2026-12-11.
+
+4. **guide-to-living-in-trinity-fl** — metaTitle: "Living in Trinity FL: Complete Resident Guide 2026" (50 chars). Added: H1 div injection; all schemas already present (BreadcrumbList + Article + FAQPage); updatedAt 2026-12-11.
+
+5. **guide-to-living-in-pinellas-park-fl** — metaTitle: "Living in Pinellas Park FL: Complete Guide 2026" (47 chars). Added: H1 div injection; all schemas already present (BreadcrumbList + Article + FAQPage); updatedAt 2026-12-11.
+
+6. **new-construction-dover-guide** — metaTitle: "New Construction Homes in Dover FL: 2026 Buyer Guide" (52 chars). Added: metaDescription (168 chars); h1 "New Construction Homes in Dover, FL: Builders and Communities in 2026"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-11.
+
+7. **luxury-homes-dover-guide** — metaTitle: "Luxury Homes in Dover FL: 2026 Buyer Guide" (42 chars). Added: metaDescription (152 chars); h1 "Luxury Living in Dover, FL: What Your Money Gets You in 2026"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-11.
+
+8. **waterfront-homes-thonotosassa-guide** — metaTitle: "Waterfront Homes in Thonotosassa FL: 2026 Guide" (47 chars). Added: metaDescription (168 chars); h1 "Waterfront Homes in Thonotosassa, FL: Pricing and Flood Zones Explained"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-11.
+
+9. **new-construction-thonotosassa-guide** — metaTitle: "New Construction in Thonotosassa FL: 2026 Guide" (47 chars). Added: metaDescription (153 chars); h1 "New Construction Homes in Thonotosassa, FL: Builders and Communities in 2026"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-11.
+
+10. **luxury-homes-thonotosassa-guide** — metaTitle: "Luxury Homes in Thonotosassa FL: 2026 Buyer Guide" (49 chars). Added: metaDescription (143 chars); h1 "Luxury Living in Thonotosassa, FL: What Your Money Gets You in 2026"; H1 div injected; BreadcrumbList + Article schemas added (FAQPage already present); updatedAt 2026-12-11.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
