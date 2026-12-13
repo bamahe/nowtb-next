@@ -4352,3 +4352,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 133 — 2026-12-13
+
+**Posts improved (10 total):**
+
+1. **luxury-homes-port-richey-guide** — metaTitle: "Luxury Homes in Port Richey FL: What Your Money Gets You" (56 chars). Added: h1 "Luxury Living in Port Richey, FL: What Your Money Gets You in 2026"; full 9,290-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+2. **waterfront-homes-new-port-richey-guide** — metaTitle: "Waterfront Homes in New Port Richey FL: Pricing & Flood Zones" (61 chars). Added: h1 "Waterfront Homes in New Port Richey, FL: Pricing and Flood Zones Explained"; full 8,961-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+3. **new-construction-new-port-richey-guide** — metaTitle: "New Construction Homes in New Port Richey FL: 2026 Guide" (56 chars). Added: h1 "New Construction Homes in New Port Richey, FL: Builders and Communities in 2026"; full 7,939-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+4. **luxury-homes-new-port-richey-guide** — metaTitle: "Luxury Homes in New Port Richey FL: What Your Money Gets You" (60 chars). Added: h1 "Luxury Living in New Port Richey, FL: What Your Money Gets You in 2026"; full 7,778-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+5. **waterfront-homes-odessa-guide** — metaTitle: "Waterfront Homes in Odessa FL: Pricing and Flood Zones" (54 chars). Added: h1 "Waterfront Homes in Odessa, FL: Pricing and Flood Zones Explained"; full 8,385-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+6. **new-construction-odessa-guide** — metaTitle: "New Construction Homes in Odessa FL: 2026 Builder Guide" (55 chars). Added: h1 "New Construction Homes in Odessa, FL: Builders and Communities in 2026"; full 7,764-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+7. **luxury-homes-odessa-guide** — metaTitle: "Luxury Homes in Odessa FL: What Your Money Gets You" (51 chars). Added: h1 "Luxury Living in Odessa, FL: What Your Money Gets You in 2026"; full 8,293-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+8. **waterfront-homes-trinity-guide** — metaTitle: "Waterfront Homes in Trinity FL: Pricing and Flood Zones" (55 chars). Added: h1 "Waterfront Homes in Trinity, FL: Pricing and Flood Zones Explained"; full 8,250-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+9. **new-construction-trinity-guide** — metaTitle: "New Construction Homes in Trinity FL: 2026 Builder Guide" (56 chars). Added: h1 "New Construction Homes in Trinity, FL: Builders and Communities in 2026"; full 7,984-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+10. **luxury-homes-trinity-guide** — metaTitle: "Luxury Homes in Trinity FL: What Your Money Gets You" (52 chars). Added: h1 "Luxury Living in Trinity, FL: What Your Money Gets You in 2026"; full 8,024-char HTML content; BreadcrumbList + Article schemas; updatedAt 2026-12-12.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** ba7a16d — pushed to `origin/main`
