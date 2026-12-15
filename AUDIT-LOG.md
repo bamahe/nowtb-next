@@ -4382,3 +4382,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** ba7a16d — pushed to `origin/main`
+
+---
+
+## Batch 134 — 2026-12-15
+
+**Posts improved (10 total):**
+
+1. **best-neighborhoods-tarpon-springs** — metaTitle: "Best Neighborhoods in Tarpon Springs FL: 2026" (45 chars). Added: metaDescription (148 chars); h1 "Best Neighborhoods in Tarpon Springs, FL: Where to Live in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; upgraded nowtb-post-content wrapper style; updatedAt 2026-12-14.
+
+2. **is-largo-fl-good-place-to-live** — metaTitle: "Is Largo FL a Good Place to Live? 2026 Review" (45 chars). Added: metaDescription (150 chars); h1 "Is Largo, FL a Good Place to Live? An Honest 2026 Assessment"; BreadcrumbList + Article schemas; H1 tldr div injected; added nowtb-post-content wrapper; updatedAt 2026-12-14.
+
+3. **best-realtor-largo** — metaTitle: "Best Realtor in Largo FL: Barrett Henry 2026" (44 chars). Added: metaDescription (152 chars); h1 "Barrett Henry: Largo FL Real Estate Expert at REMAX Collective"; BreadcrumbList + Article schemas; H1 tldr div injected; added nowtb-post-content wrapper; updatedAt 2026-12-14.
+
+4. **safety-harbor-fl-schools-guide** — metaTitle: "Safety Harbor FL Schools: Ratings & Zones 2026" (46 chars). Added: metaDescription (146 chars); h1 field "Safety Harbor FL Schools: Public, Private, and Magnet Options Explained"; H1 tldr div injected before bbs-quick-answer block; updatedAt 2026-12-14.
+
+5. **safety-harbor-fl-commute-guide** — metaTitle: "Safety Harbor FL Commute Guide: Drive Times 2026" (48 chars). Added: metaDescription (150 chars); h1 field "Safety Harbor FL Commute Guide: Drive Times, Routes, and Transit Options"; H1 tldr div injected; updatedAt 2026-12-14.
+
+6. **safety-harbor-fl-property-taxes** — metaTitle: "Safety Harbor FL Property Taxes: Rates 2026" (43 chars). Added: metaDescription (155 chars); h1 field "Safety Harbor FL Property Taxes: Millage Rates, Homestead Exemption, and How to Appeal"; H1 tldr div injected; updatedAt 2026-12-14.
+
+7. **safety-harbor-fl-investment-property** — metaTitle: "Safety Harbor FL Investment Property: ROI Guide 2026" (52 chars). Added: metaDescription (149 chars); h1 field "Investing in Safety Harbor FL Real Estate: Long-Term Rentals, Short-Term Rentals, and ROI Analysis"; H1 tldr div injected; updatedAt 2026-12-14.
+
+8. **st-pete-beach-fl-homes-for-sale-guide** — metaTitle: "St. Pete Beach Homes for Sale: 2026 Buyer Guide" (47 chars). Added: metaDescription (142 chars); h1 field "St. Pete Beach FL Homes for Sale: Complete Buyer's Guide to Every Neighborhood"; H1 tldr div injected; updatedAt 2026-12-14.
+
+9. **st-pete-beach-fl-real-estate-guide** — metaTitle: "St. Pete Beach FL Real Estate: 2026 Guide" (41 chars). Added: metaDescription (146 chars); h1 field "St. Pete Beach FL Real Estate Guide: 2026 Buyer and Seller Market Analysis"; H1 tldr div injected; updatedAt 2026-12-14.
+
+10. **st-pete-beach-fl-cost-of-living** — metaTitle: "Cost of Living in St. Pete Beach FL: 2026" (41 chars). Added: metaDescription (148 chars); h1 field "Cost of Living in St. Pete Beach FL: Complete Ownership Cost Breakdown"; H1 tldr div injected; updatedAt 2026-12-14.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** c8c6b80 — pushed to `origin/main`
