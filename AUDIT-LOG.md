@@ -4412,3 +4412,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** c8c6b80 — pushed to `origin/main`
+
+---
+
+## Batch 135 — 2026-12-16
+
+**Posts improved (10 total):**
+
+1. **waterfront-homes-gibsonton-guide** — metaTitle: "Waterfront Homes in Gibsonton FL: Pricing & Flood Zones 2026" (60 chars). Added: metaDescription (148 chars); h1 "Waterfront Homes in Gibsonton, FL: Pricing and Flood Zones Explained"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+2. **new-construction-gibsonton-guide** — metaTitle: "New Construction in Gibsonton FL: Builders & Communities 2026" (61 chars). Added: metaDescription (158 chars); h1 "New Construction Homes in Gibsonton, FL: Builders and Communities in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+3. **luxury-homes-gibsonton-guide** — metaTitle: "Luxury Homes in Gibsonton FL: What Your Money Gets You 2026" (59 chars). Added: metaDescription (138 chars); h1 "Luxury Living in Gibsonton, FL: What Your Money Gets You in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+4. **waterfront-homes-wimauma-guide** — metaTitle: "Waterfront Homes in Wimauma FL: Pricing & Flood Zones 2026" (58 chars). Added: metaDescription (147 chars); h1 "Waterfront Homes in Wimauma, FL: Pricing and Flood Zones Explained"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+5. **new-construction-wimauma-guide** — metaTitle: "New Construction in Wimauma FL: Builders & Communities 2026" (59 chars). Added: metaDescription (160 chars); h1 "New Construction Homes in Wimauma, FL: Builders and Communities in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+6. **luxury-homes-wimauma-guide** — metaTitle: "Luxury Homes in Wimauma FL: What Your Money Gets You 2026" (57 chars). Added: metaDescription (137 chars); h1 "Luxury Living in Wimauma, FL: What Your Money Gets You in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+7. **waterfront-homes-westchase-guide** — metaTitle: "Waterfront Homes in Westchase FL: Pricing & Flood Zones 2026" (60 chars). Added: metaDescription (140 chars); h1 "Waterfront Homes in Westchase, FL: Pricing and Flood Zones Explained"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+8. **new-construction-westchase-guide** — metaTitle: "New Construction in Westchase FL: Builders & Communities 2026" (61 chars). Added: metaDescription (159 chars); h1 "New Construction Homes in Westchase, FL: Builders and Communities in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+9. **luxury-homes-westchase-guide** — metaTitle: "Luxury Homes in Westchase FL: What Your Money Gets You 2026" (59 chars). Added: metaDescription (144 chars); h1 "Luxury Living in Westchase, FL: What Your Money Gets You in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+10. **waterfront-homes-town-n-country-guide** — metaTitle: "Waterfront Homes in Town N Country FL: Pricing 2026" (51 chars). Added: metaDescription (144 chars); h1 "Waterfront Homes in Town N Country, FL: Pricing and Flood Zones Explained"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-15.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+>>>>>>> bfc4351 (SEO Batch 135: metaTitle, metaDescription, H1, and schemas for 10 guide posts (Gibsonton, Wimauma, Westchase, Town N Country waterfront/new-construction/luxury))
