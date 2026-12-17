@@ -4442,3 +4442,33 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 >>>>>>> bfc4351 (SEO Batch 135: metaTitle, metaDescription, H1, and schemas for 10 guide posts (Gibsonton, Wimauma, Westchase, Town N Country waterfront/new-construction/luxury))
+
+---
+
+## Batch 136 — 2026-12-17
+
+**Posts improved (10 total):**
+
+1. **first-time-homebuyer-checklist-tampa-bay** — metaTitle: "First-Time Homebuyer Checklist: Tampa Bay 2026" (46 chars). Added: metaDescription (145 chars); h1 "The Real First-Time Homebuyer Checklist for Tampa Bay (No Fluff)"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+2. **moving-to-tampa-bay-from-up-north** — metaTitle: "Moving to Tampa Bay from Up North: 2026 Guide" (45 chars). Added: metaDescription (150 chars); h1 "Moving to Tampa Bay from Up North: What to Expect in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+3. **is-riverview-fl-good-place-to-live** — metaTitle: "Is Riverview FL a Good Place to Live? 2026" (42 chars). Added: metaDescription (141 chars); h1 "Is Riverview, FL a Good Place to Live? Complete 2026 Guide"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+4. **things-to-do-riverview-fl** — metaTitle: "Best Restaurants & Things to Do in Riverview FL" (47 chars). Added: metaDescription (155 chars); h1 "Best Restaurants and Things to Do in Riverview, FL"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+5. **riverview-fl-property-taxes-2026** — metaTitle: "Riverview FL Property Taxes 2026: Rates & Exemptions" (52 chars). Added: metaDescription (153 chars); h1 "Riverview FL Property Taxes 2026: What Homeowners Pay"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+6. **riverview-new-construction-2026** — metaTitle: "Riverview FL New Construction 2026: Communities & Builders" (57 chars). Added: metaDescription (147 chars); h1 "Riverview FL New Construction: Communities and Builders in 2026"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+7. **brandon-fl-market-history** — metaTitle: "Brandon FL Housing Market: 10-Year Price Trends 2026" (52 chars). Added: metaDescription (137 chars); h1 "Brandon FL Housing Market: 10-Year Price Trends and What They Mean for Buyers"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+8. **is-indian-shores-fl-good-place-to-live** — metaTitle: "Is Indian Shores FL a Good Place to Live? 2026" (46 chars). Added: metaDescription (139 chars); h1 "Is Indian Shores, FL a Good Place to Live? Honest 2026 Guide"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+9. **is-redington-shores-fl-good-place-to-live** — metaTitle: "Is Redington Shores FL a Good Place to Live? 2026" (49 chars). Added: metaDescription (150 chars); h1 "Is Redington Shores, FL a Good Place to Live? Honest 2026 Guide"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+10. **is-redington-beach-fl-good-place-to-live** — metaTitle: "Is Redington Beach FL a Good Place to Live? 2026" (48 chars). Added: metaDescription (143 chars); h1 "Is Redington Beach, FL a Good Place to Live? Honest 2026 Guide"; BreadcrumbList + Article schemas; H1 tldr div injected; updatedAt 2026-12-16.
+
+**Build:** Passed (Next.js build, all routes pre-rendered successfully)
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+**Git commit:** 51f845e — pushed to `origin/main`
