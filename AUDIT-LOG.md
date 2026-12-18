@@ -4472,3 +4472,14 @@ All 10 Valrico spoke pages replaced boilerplate (~4,200 chars each) with topic-s
 **Build:** Passed (Next.js build, all routes pre-rendered successfully)
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 **Git commit:** 51f845e — pushed to `origin/main`
+
+---
+
+## Batch 137 — 2026-12-18
+
+**Posts improved (10 total):** best-time-to-move-to-tampa-bay, southern-fresh-safety-harbor-best-fried-chicken-tampa-bay, how-to-check-permit-history-hillsborough-county, how-to-find-cdd-fees-florida-home, solar-panel-liens-florida-home-buying, buyer-due-diligence-checklist-tampa-bay, buying-home-with-solar-panels-florida, selling-home-with-solar-panels-florida, solar-lease-transfer-florida-selling, westchase-home-valuation-guide.
+
+Audit found titles, meta descriptions, schemas and FAQ already in place. Fixes: added missing on-page H1 to southern-fresh post; added "Where Can I Read More Related Guides?" internal-link sections (including ViVi Property Management where relevant) so every post has 10+ unique internal links; updatedAt 2026-12-17.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
