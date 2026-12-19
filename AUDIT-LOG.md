@@ -4483,3 +4483,14 @@ Audit found titles, meta descriptions, schemas and FAQ already in place. Fixes: 
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 138 — 2026-12-19
+
+**Posts improved (10 total):** is-lakeland-fl-good-place-to-live, lakeland-fl-commute-guide, lakeland-fl-cost-of-living, lakeland-fl-homes-for-sale-guide, lakeland-fl-new-construction, lakeland-fl-property-taxes, lakeland-fl-real-estate-guide, lakeland-fl-schools-guide, lakeland-fl-waterfront-homes, is-venice-fl-good-place-to-live.
+
+These had zero internal links, no metaTitle and over-length meta descriptions. Added: metaTitle (under 50 chars, differs from H1); h1; metaDescription trimmed to 110-170 chars (Venice one written fresh); "Where Can I Read More Related Guides?" section with 18-21 unique internal links (city hub, sibling guides, neighborhood pages, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); BreadcrumbList schema where missing; updatedAt 2026-12-18.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
