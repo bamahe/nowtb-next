@@ -4494,3 +4494,16 @@ These had zero internal links, no metaTitle and over-length meta descriptions. A
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 139 — 2026-12-20
+
+**Posts improved (10 total):** venice-fl-commute-guide, venice-fl-cost-of-living, venice-fl-homes-for-sale-guide, venice-fl-neighborhoods-where-to-live-near-gulf, venice-fl-new-construction, venice-fl-property-taxes, venice-fl-real-estate-guide, home-inspection-checklist-tampa-bay-buyers, tampa-bay-condo-buying-guide-first-time-buyers, best-townhome-communities-tampa-bay-fl.
+
+These had zero internal links, no metaTitle, no on-page H1 field and (for the Tampa Bay three) no meta description. Added: metaTitle (under 50 chars, differs from H1); h1; metaDescription (110-170 chars); "Where Can I Read More Related Guides?" section with 20-30 unique internal links (city and neighborhood spokes, sibling guides, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); BreadcrumbList and Article schemas with Barrett Henry as author; updatedAt 2026-12-19. Existing FAQPage schema left intact. No content removed.
+
+**Note:** Remaining posts with zero internal links: about 380 (e.g. arista-valrico-grand-opening, florida-insurance-reform-what-sb-2a-means, sell-home-fast-kenneth-city, remaining venice/north-port related posts). Suggested next batch candidates.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
