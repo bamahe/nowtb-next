@@ -4507,3 +4507,16 @@ These had zero internal links, no metaTitle, no on-page H1 field and (for the Ta
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 140 — 2026-12-21
+
+**Posts improved (10 total):** fishhawk-ranch-pool-homes, north-port-fl-homes-affordable-new-construction-near-sarasota, tampa-bay-insurance-premiums-finally-stabilizing, sell-home-fast-spring-hill, wellen-park-downtown-opens-north-port-transformation, parrish-florida-fastest-growing-zip-code-tampa-bay, tampa-bay-real-estate-market-update-november-2024, sarasota-fl-condo-guide-prices-hoa-fees, sell-home-fast-kenneth-city, berry-bay-wimauma-d-r-horton-affordable-new-construction.
+
+These had zero internal links. Added: metaTitle and metaDescription where missing (110-170 chars); new on-page h1 differing from the title tag; "Where Can I Read More Related Guides?" section with 26-34 unique internal links (sibling posts, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); BreadcrumbList and Article schemas where missing; updatedAt 2026-12-21. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** about 170 posts still have fewer than 5 internal links (e.g. town-n-country, westchase, plant-city, dover, sell-home-fast-oldsmar, retiring-tampa-bay-best-55-plus-communities, hurricane-ian-missed-tampa-but-insurance-crisis-did-not).
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
