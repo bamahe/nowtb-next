@@ -4520,3 +4520,16 @@ These had zero internal links. Added: metaTitle and metaDescription where missin
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 141 — 2026-12-22
+
+**Posts improved (10 total):** arista-valrico-grand-opening-new-gated-community, florida-insurance-reform-what-sb-2a-means-for-homeowners, hurricane-ian-missed-tampa-but-insurance-crisis-did-not, mirada-lagoon-now-open-what-it-means-for-pasco-home-values, retiring-tampa-bay-best-55-plus-communities, starkey-ranch-adds-new-phase-esplanade-55-plus-opens, venice-fl-schools-guide, venice-fl-waterfront-homes, home-staging-tips-sell-tampa-bay-homes-faster, how-to-get-best-mortgage-rate-tampa-bay.
+
+These had zero or one internal links and no metaTitle, metaDescription or h1. Added: metaTitle (under 50 chars, differs from H1); h1; metaDescription (110-170 chars); "Where Can I Read More Related Guides?" section with 20-25 unique internal links (sibling guides, city pages, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); BreadcrumbList and Article schemas with Barrett Henry as author; updatedAt 2026-12-21. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Posts still with few internal links: weeki-wachee-fl-* guides, lakeland-fl-investment-property, town-n-country-fl-investment-property, venice-fl-investment-property, venice-fl-real-estate-guide-beaches-homes-prices, is-weeki-wachee-fl-good-place-to-live, lakewood-ranch-vs-wesley-chapel-two-master-planned-communities, north-port-fl-new-construction-communities-prices, tampa-bay-property-taxes-explained-rates-exemptions-appeals. Suggested next batch.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
