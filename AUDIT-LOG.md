@@ -4533,3 +4533,17 @@ These had zero or one internal links and no metaTitle, metaDescription or h1. Ad
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+---
+
+## Batch 142 — 2026-12-23
+
+**Posts improved (10 total):** is-weeki-wachee-fl-good-place-to-live, weeki-wachee-fl-commute-guide, weeki-wachee-fl-cost-of-living, weeki-wachee-fl-homes-for-sale-guide, weeki-wachee-fl-new-construction, weeki-wachee-fl-property-taxes, weeki-wachee-fl-real-estate-guide, weeki-wachee-fl-schools-guide, weeki-wachee-fl-waterfront-homes, lakeland-fl-investment-property.
+
+These had one internal link and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); h1; metaDescription (110-170 chars); "Where Can I Read More Related Guides?" section with 23-30 unique internal links (sibling guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); BreadcrumbList and Article schemas where missing; updatedAt 2026-12-22. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: venice-fl-investment-property, town-n-country-fl-investment-property, venice-fl-real-estate-guide-beaches-homes-prices, lakewood-ranch-vs-wesley-chapel-two-master-planned-communities, north-port-fl-new-construction-communities-prices, tampa-bay-property-taxes-explained-rates-exemptions-appeals, then brooksville/bartow/auburndale/englewood guides (2 links each).
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
