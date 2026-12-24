@@ -4547,3 +4547,16 @@ These had one internal link and no metaTitle or h1. Added: metaTitle (under 50 c
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
 
+
+---
+
+## Batch 143 — 2026-12-24
+
+**Posts improved (10 total):** brooksville-fl-commute-guide, brooksville-fl-cost-of-living, brooksville-fl-flood-zones, brooksville-fl-homes-for-sale-guide, brooksville-fl-new-construction, brooksville-fl-property-taxes, venice-fl-investment-property, venice-fl-real-estate-guide-beaches-homes-prices, north-port-fl-new-construction-communities-prices, lakewood-ranch-vs-wesley-chapel-two-master-planned-communities.
+
+These had one or two internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 27-30 unique internal links (sibling guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList where missing; updatedAt 2026-12-23. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: auburndale, englewood, osprey, oldsmar, sarasota, mulberry and apollo-beach guides (2 links each), plus brooksville-fl-schools-guide, brooksville-fl-real-estate-guide and brooksville-fl-waterfront-homes.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
