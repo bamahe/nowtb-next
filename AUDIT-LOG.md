@@ -4560,3 +4560,17 @@ These had one or two internal links and no metaTitle or h1. Added: metaTitle (un
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 144 — 2026-12-25
+
+**Posts improved (10 total):** tampa-bay-property-taxes-explained-rates-exemptions-appeals, apollo-beach-fl-investment-guide, auburndale-fl-commute-guide, auburndale-fl-property-taxes, auburndale-fl-waterfront-homes, bartow-fl-commute-guide, bartow-fl-property-taxes, bartow-fl-schools-guide, brooksville-fl-schools-guide, brooksville-fl-waterfront-homes.
+
+These had one or two internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA) where missing or replaced; "Where Can I Read More Related Guides?" section with 26-35 unique internal links (sibling guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList where missing; updatedAt 2026-12-24. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: englewood, osprey, oldsmar, sarasota, dundee, lecanto and bartow/auburndale remaining guides (2 links each), plus brooksville-fl-real-estate-guide.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
