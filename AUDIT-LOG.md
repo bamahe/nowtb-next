@@ -4574,3 +4574,17 @@ These had one or two internal links and no metaTitle or h1. Added: metaTitle (un
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 145 — 2026-12-26
+
+**Posts improved (10 total):** englewood-fl-commute-guide, englewood-fl-property-taxes, englewood-fl-schools-guide, lecanto-fl-commute-guide, lecanto-fl-investment-property, lecanto-fl-new-construction, lecanto-fl-property-taxes, lecanto-fl-schools-guide, dundee-fl-investment-property, brooksville-fl-real-estate-guide.
+
+These had one or two internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 27-28 unique internal links (sibling guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList where missing; updatedAt 2026-12-25. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: nokomis, osprey, oldsmar, is-*-good-place-to-live (oldsmar, osprey, sarasota, westchase), mulberry, north-port-fl-property-taxes, dundee-fl-* remaining guides, englewood remaining guides, plant-city-fl-downtown-living, town-n-country-fl-investment-property.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
