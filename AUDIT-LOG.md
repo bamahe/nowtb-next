@@ -4588,3 +4588,17 @@ These had one or two internal links and no metaTitle or h1. Added: metaTitle (un
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 146 — 2026-12-27
+
+**Posts improved (10 total):** oldsmar-fl-commute-guide, oldsmar-fl-cost-of-living, oldsmar-fl-homes-for-sale-guide, oldsmar-fl-investment-property, oldsmar-fl-new-construction, oldsmar-fl-property-taxes, oldsmar-fl-real-estate-guide, oldsmar-fl-schools-guide, is-oldsmar-fl-good-place-to-live, town-n-country-fl-investment-property.
+
+The Oldsmar posts had two internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 33-37 internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; updatedAt 2026-12-26. Town 'n' Country investment post already had metadata, so only the links section was added. Existing FAQPage and BreadcrumbList schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: nokomis, osprey, san-antonio, sarasota guides, is-*-good-place-to-live (osprey, sarasota, westchase), mulberry-fl-property-taxes, north-port-fl-property-taxes, plant-city-fl-downtown-living.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
