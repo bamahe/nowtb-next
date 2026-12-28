@@ -4602,3 +4602,17 @@ The Oldsmar posts had two internal links and no metaTitle or h1. Added: metaTitl
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 147 — 2026-12-28
+
+**Posts improved (10 total):** san-antonio-fl-homes-for-sale-guide, san-antonio-fl-schools-guide, san-antonio-fl-commute-guide, san-antonio-fl-cost-of-living, san-antonio-fl-property-taxes, san-antonio-fl-new-construction, san-antonio-fl-investment-property, san-antonio-fl-flood-zones, sell-home-fast-oldsmar, plant-city-fl-downtown-living.
+
+These had two or three internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 30-38 internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList where missing; updatedAt 2026-12-27. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: nokomis, osprey, sarasota guides, is-*-good-place-to-live (osprey, sarasota, westchase), north-port guides (schools, commute, cost-of-living, property-taxes, new-construction, investment, waterfront), mulberry-fl-property-taxes, plant-city-fl-no-hoa-homes, spring-hill-fl-real-estate-guide-best-neighborhoods-prices, odessa schools/property-taxes.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
