@@ -4616,3 +4616,17 @@ These had two or three internal links and no metaTitle or h1. Added: metaTitle (
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 148 — 2026-12-29
+
+**Posts improved (10 total):** nokomis-fl-commute-guide, nokomis-fl-cost-of-living, nokomis-fl-flood-zones, nokomis-fl-investment-property, nokomis-fl-new-construction, nokomis-fl-schools-guide, nokomis-fl-waterfront-homes, osprey-fl-commute-guide, osprey-fl-cost-of-living, osprey-fl-new-construction.
+
+These had two internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 42 unique internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList where missing; updatedAt 2026-12-28. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: osprey (homes-for-sale, schools, real-estate, property-taxes, waterfront, investment, flood-zones, best-neighborhoods, moving-to, things-to-do), nokomis (homes-for-sale, real-estate, property-taxes), sarasota and siesta-key guides, is-osprey/is-sarasota-good-place-to-live, mulberry-fl-property-taxes, north-port-fl-property-taxes.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
