@@ -156,6 +156,16 @@ const nextConfig = {
     const communityFlattenExclusions = getCommunityFlattenExclusions().join('|');
 
     return [
+      // ── DEAD LISTING: 30935 WHITLOCK DR ─────────────────────────────────────
+      // The listing died, but the page was still serving "Active · $274,900".
+      // Redirect rather than delete: printed QR codes and shared links keep
+      // working, and the page files are untouched. `permanent: false` (307) on
+      // purpose — a 301 gets cached hard by browsers and is painful to undo if
+      // the home comes back on market. To restore, delete these two entries.
+      // Must stay ABOVE the :city flatten rules below, which match first.
+      { source: "/30935-whitlock-dr", destination: "/properties/", permanent: false },
+      { source: "/30935-whitlock-dr/:path*", destination: "/properties/", permanent: false },
+
       // ── AMENDMENT 3 CONSOLIDATION ───────────────────────────────────────────
       // /blog/florida-property-tax-amendment-2026/ (published Oct 6 2026) and
       // /guides/florida-amendment-3-property-tax/ were both targeting
