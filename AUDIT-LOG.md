@@ -4630,3 +4630,17 @@ These had two internal links and no metaTitle or h1. Added: metaTitle (under 50 
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 149 — 2026-12-30
+
+**Posts improved (10 total):** osprey-fl-homes-for-sale-guide, osprey-fl-schools-guide, is-osprey-fl-good-place-to-live, osprey-fl-real-estate-guide, osprey-fl-property-taxes, osprey-fl-investment-property, osprey-fl-waterfront-homes, osprey-fl-flood-zones, best-neighborhoods-osprey-fl, moving-to-osprey-fl.
+
+These had two or three internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 38 unique internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList; updatedAt 2026-12-29. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: things-to-do-osprey-fl, ozona things-to-do, nokomis (homes-for-sale, real-estate, property-taxes), sarasota and siesta-key guides, is-sarasota/is-westchase-good-place-to-live, westchase-fl-real-estate-guide, mulberry-fl-property-taxes, north-port-fl-property-taxes, wimauma-fl-property-taxes, weeki-wachee-fl-investment-property.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
