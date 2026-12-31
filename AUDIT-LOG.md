@@ -4644,3 +4644,17 @@ These had two or three internal links and no metaTitle or h1. Added: metaTitle (
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 150 — 2026-12-31
+
+**Posts improved (10 total):** sarasota-fl-homes-for-sale-guide, sarasota-fl-schools-guide, sarasota-fl-commute-guide, is-sarasota-fl-good-place-to-live, sarasota-fl-real-estate-guide, sarasota-fl-cost-of-living, sarasota-fl-property-taxes, sarasota-fl-new-construction, sarasota-fl-investment-property, sarasota-fl-waterfront-homes.
+
+These had two internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 38 unique internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList; updatedAt 2026-12-30. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: siesta-key guides (homes-for-sale, schools, commute, real-estate, cost-of-living, property-taxes, new-construction, investment, waterfront, flood-zones), north-port guides, things-to-do-osprey-fl, things-to-do-ozona-fl, mulberry-fl-property-taxes, weeki-wachee-fl-investment-property, odessa guides, plant-city-fl-no-hoa-homes.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
