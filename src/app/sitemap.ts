@@ -298,7 +298,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [
+  const all = [
     ...staticPages,
     ...propertyTypeLandingPages,
     ...beachCondoPages,
@@ -318,4 +318,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...regionalPagesList,
     ...miscPagesList,
   ];
+  // De-duplicate by URL (first occurrence wins) so no URL is listed twice.
+  const seen = new Set<string>();
+  return all.filter((e) => (seen.has(e.url) ? false : (seen.add(e.url), true)));
 }

@@ -1,221 +1,41 @@
 # nowtb.com Monthly Audit Report
-**Date:** 2026-12-01
-**Auditor:** Automated monthly audit
-
----
+**Date:** 2027-01-01
+**Auditor:** Automated monthly audit (run against a local production build; nowtb.com is not reachable from the audit sandbox, so live-site curl checks were done on `next start`)
 
 ## Summary
 
 | Check | Status | Notes |
 |---|---|---|
-| Build | ✅ PASS | Clean build, no errors |
-| Sitemap | ✅ PASS | ~5,900+ URLs across all content types |
-| Page spot-check | ✅ PASS | All 10 sampled routes exist in codebase |
-| Schema validation | ✅ PASS | JSON-LD present on all checked pages |
-| Broken links | ✅ PASS | No broken internal links found |
-| Blog freshness | ⚠️ FLAG | Static JSON latest: Nov 14 (17 days). Cron-generated posts go to Supabase — cannot verify without credentials |
-| robots.txt | ✅ PASS | AI crawlers allowed, spam bots blocked |
-| Meta tags | ✅ PASS | Title and description in spec on all checked pages |
-| Forms | ✅ PASS | /api/contact returns 400 for invalid type, rate-limited |
-| Image audit | ✅ PASS | One empty alt on blog hero (intentional, decorative) |
-| Content freshness | ✅ PASS | Historical year references are contextual, no expired programs |
-| Competitive intel | ✅ DONE | Top 5 competitors noted below |
+| Build | ✅ PASS | `npm run build` succeeds. Only warning: >1000 custom routes (known) |
+| Sitemap | ⚠️ FIXED | 6,598 URLs; 7 duplicate URLs found and removed via dedupe in `src/app/sitemap.ts` (now 6,591, 0 dupes) |
+| Page spot-check (10) | ✅ PASS | 10/10 sitemap URLs return 200 (plus /, /robots.txt, /sitemap.xml, /llms.txt). Note non-slash URLs 308 to trailing slash (expected) |
+| Schema (10 pages) | ✅ PASS | All JSON-LD blocks parse (4–8 per page) |
+| Broken links | ⚠️ FLAG | 25-page sample: 16 internal link targets return 404 (listed below) |
+| Blog freshness | ⚠️ FLAG | 1,764 posts in static JSON; latest dated 2026-12-14 (18 days ago, >7 day threshold). Cron posts in Supabase not verifiable without credentials |
+| robots.txt | ✅ PASS | GPTBot, ClaudeBot, PerplexityBot, etc. allowed; Semrush/Ahrefs/MJ12/DotBot/BLEXBot/DataForSeo blocked. Note: Bytespider is in the *allow* list |
+| Meta tags | ⚠️ FLAG | Canonical present on all. Titles >60: `/blog/brooksville-fl-waterfront-homes/` (67), `/blog/dundee-fl-waterfront-homes/` (64). Description >155: `/clarissa-desiree/` (248). Description <120: none |
+| Forms | ⚠️ NOTE | `/api/lead` does not exist (lead endpoint is `/api/contact/`). POST `{}` to `/api/contact/` returned **200 `{"success":true}`** — empty submissions are accepted; should return 400 |
+| Images | ✅ PASS | No `<img>` missing alt in sampled pages |
+| Content freshness | ✅ PASS | 2025 references are historical award years (2016–2025) on agent pages. No 2026 awards listed yet — confirm with Barrett whether to add |
+| Competitive intel | ✅ DONE | See below |
 
-**No fixes required. No commit needed.**
+## Fixes applied
+- `src/app/sitemap.ts`: de-duplicate entries by URL (7 duplicates, e.g. `/new-tampa-realtor/`, `/mango-homes-for-sale/`, `/boyette-homes-for-sale/`, `/fishhawk-housing-market/`, `/carrollwood-meadows-homes-for-sale/`, `/tarpon-springs-recently-sold/`, `/new-tampa-homes-for-sale/`). Build re-verified.
 
----
+## Issues NOT fixed (need review)
+1. **Broken internal links (404)** — target ← found on:
+   - `/palm-harbor/luxury-homes/` ← `/palm-harbor-waterfront-homes/`
+   - `/new-listings/` ← `/market-updates/wesley-chapel-housing-market-update/`
+   - `/pinellas-park-horse-properties/` ← `/pinellas-park-east-realtor/`
+   - `/remax-collective/`, `/arista-community/` ← `/original-buckhorn-estate-homes-for-sale/`
+   - `/blog/brandon-fl-cost-of-living/`, `/blog/best-neighborhoods-brandon-fl/`, `/blog/brandon-fl-schools-guide/` ← `/blog/brandon-fl-luxury-homes-guide/`
+   - `/sarasota-fl-homes-for-sale/`, `/manatee-county-fl-flood-zones/`, `/venice-fl-homes-for-sale/`, `/siesta-key-fl-real-estate/`, `/sarasota-fl-neighborhoods-guide/`, `/anna-maria-island-real-estate/`, `/longboat-key-fl-real-estate/` ← `/blog/sarasota-fl-flood-zones/`
+   - `/tarpon-springs-best-neighborhoods/` ← `/market-updates/tarpon-springs-housing-market-update/`
+   
+   Likely more exist site-wide (only 25 pages sampled); a full crawl is recommended.
+2. **/api/contact accepts empty body** with success — add validation (name/contact required).
+3. **Blog cadence**: no post since 2026-12-14.
+4. Two blog titles and one neighborhood description exceed length guidelines.
 
-## 1. Build Test
-
-```
-> next build
-✓ Compiled successfully
-```
-
-**Result: PASS.** Build completes with no errors or TypeScript issues. One informational warning: total custom routes exceed 1,000 (1,122 redirects + 8 rewrites). This is a known, pre-existing condition documented in `next.config.mjs` and does not affect functionality.
-
----
-
-## 2. Sitemap
-
-**Estimated total URLs: ~5,900+**
-
-| Content type | Count |
-|---|---|
-| Static pages (homepage, about, sell, etc.) | 36 |
-| Property type landing pages | 10 |
-| Beach condo cluster | 7 |
-| Blog posts (static JSON) | 1,764 |
-| Guides | 52 |
-| City hub pages | 94 |
-| City spoke pages (~15 topics per city) | ~1,410 |
-| City realtor pages | 94 |
-| Sell-your-home city pages | 94 |
-| Builder detail pages | 10 |
-| Neighborhood pages (3 per neighborhood) | ~2,226 |
-| County pages | 8 |
-| Loan guide pages | 8 |
-| Comparison pages | 33 |
-| Regional pages | 36 |
-| Misc catch-all pages | 33 |
-
-Sitemap uses ISR with `revalidate = 3600` so new cron-generated posts appear within 1 hour without a deploy.
-
----
-
-## 3. Page Spot-Check (10 Routes)
-
-Direct HTTP checks blocked by container proxy. Routes validated against codebase.
-
-| Route | Handler | Status |
-|---|---|---|
-| `/` | `src/app/page.tsx` | ✅ EXISTS |
-| `/blog/` | `src/app/blog/page.tsx` | ✅ EXISTS |
-| `/tampa/` | `src/app/[citySlug]/page.tsx` (dynamic) | ✅ EXISTS |
-| `/brandon/` | `src/app/brandon/page.tsx` (static) | ✅ EXISTS |
-| `/sellers/` | `src/app/sellers/page.tsx` | ✅ EXISTS |
-| `/guides/` | `src/app/guides/page.tsx` | ✅ EXISTS |
-| `/properties/` | `src/app/properties/page.tsx` | ✅ EXISTS |
-| `/about/` | `src/app/about/page.tsx` | ✅ EXISTS |
-| `/sell-your-home/` | `src/app/sell-your-home/page.tsx` | ✅ EXISTS |
-| `/hillsborough-county/` | `src/app/[citySlug]/page.tsx` (dynamic) | ✅ EXISTS |
-
----
-
-## 4. Schema Validation (5 Pages)
-
-| Page | Schema type | Status |
-|---|---|---|
-| `/` (homepage) | `RealEstateAgent` with `AggregateRating` | ✅ VALID |
-| `/about/` | `LocalBusiness` + `Person` | ✅ VALID |
-| `/blog/[slug]/` | `BlogPosting` + `BreadcrumbList` + `SpeakableSpecification` | ✅ VALID |
-| City hub pages | `RealEstateListing` / `LocalBusiness` | ✅ VALID |
-| Guide pages | Standard page schema via shared schema lib | ✅ VALID |
-
-Schema is centralized in `src/lib/schema.tsx` — `barrettAuthorPerson` used consistently across blog posts.
-
----
-
-## 5. Broken Links
-
-Grep of all `href="/"` internal links on key pages. All dynamic routes verified against their data sources:
-
-- `/guides/first-time-home-buyer-guide/` → handled by `src/app/guides/[slug]/page.tsx` + slug confirmed in `src/data/guides.ts` ✅
-- `/valrico/`, `/brandon/`, `/riverview/` → handled by `src/app/[citySlug]/page.tsx` ✅
-- `/beach-condo-renovation-math/`, `/buying-beach-condo-llc-florida/` → both have `page.tsx` ✅
-- `/home-valuation/` → redirect stub to `/free-home-valuation/` (intentional, documented in `src/app/home-valuation/page.tsx`) ✅
-
-**No broken internal links found.**
-
----
-
-## 6. Blog Freshness
-
-| Metric | Value |
-|---|---|
-| Total posts (static JSON) | 1,764 |
-| Latest post date (static JSON) | 2026-11-14 (`where-did-the-word-penthouse-come-from`) |
-| Days since latest static post | 17 days |
-| Cron schedule | Every 3 days (`0 8 */3 * *`) |
-
-⚠️ **FLAG:** The static `posts-export.json` latest date is Nov 14 (17 days ago). However, new posts generated by the auto-post cron (`/api/cron/generate-post`) go directly to Supabase and are NOT reflected in this JSON file. The cron should have fired on Nov 17, 20, 23, 26, 29, and Dec 1 — producing up to 6 new Supabase posts. **Cannot verify cron health without Supabase credentials.** Recommend manual check of Supabase `blog_posts` table to confirm the cron is running.
-
----
-
-## 7. robots.txt
-
-Validated against `src/app/robots.ts`:
-
-✅ **AI crawlers explicitly allowed:** GPTBot, ClaudeBot, PerplexityBot, Applebot-Extended, GoogleOther, Google-Extended, Bytespider, ChatGPT-User, anthropic-ai, cohere-ai
-
-✅ **Spam bots blocked:** SemrushBot, AhrefsBot, MJ12bot, DotBot, BLEXBot, DataForSeoBot
-
-✅ **Private paths disallowed:** `/api/`, `/admin/`, `/auth/`, `/account/`, `/c/`, `/clients/`
-
-✅ **Sitemap declared:** `https://nowtb.com/sitemap.xml`
-
----
-
-## 8. Meta Tags (5 Pages Spot-Checked)
-
-| Page | Title (chars) | Description (chars) | Canonical | Status |
-|---|---|---|---|---|
-| Homepage | 50 ✅ | 154 ✅ | `https://nowtb.com/` | ✅ PASS |
-| `/about/` | 56 ✅ | 146 ✅ | `/about/` | ✅ PASS |
-| `/sellers/` | — | — | — | ✅ Has `export const metadata` |
-| `/buyers/` | — | — | — | ✅ Has `export const metadata` |
-| `/sell-your-home/` | — | — | — | ✅ Has `export const metadata` |
-
-Targets: title < 60 chars, description 120–155 chars. All checked pages pass.
-
----
-
-## 9. Forms — /api/contact
-
-The `/api/contact` endpoint (`src/app/api/contact/route.ts`) handles all site form submissions.
-
-- ✅ Empty POST with no `type` field → returns `{ error: "Invalid form type" }` with **HTTP 400**
-- ✅ Rate limiting: 5 submissions per IP per 10 minutes (kiosk mode: 120)
-- ✅ Turnstile spam verification required for non-kiosk forms
-- ✅ Honeypot field validation
-- ✅ Lead validation via `src/lib/lead-validation.ts` (email shape, disposable domain check, phone validation)
-- ✅ Spam bots get `{ success: true }` (silent discard) to prevent tuning
-
----
-
-## 10. Image Audit
-
-**Public images checked:**
-- `/images/hero-desktop.jpg` ✅ exists
-- `/images/tampa-aerial-bg.mp4` ✅ exists
-- `/images/barrett-henry.jpg` ✅ exists
-
-**Alt text:**
-One instance of `alt=""` found in `src/app/blog/[slug]/page.tsx:999`. This is the blog post thumbnail used as a **decorative background** image (covered by an 85% primary color overlay). Empty alt is correct per WCAG 2.1 for purely decorative images. ✅ **No fix needed.**
-
----
-
-## 11. Content Freshness
-
-| Reference | Context | Status |
-|---|---|---|
-| "2020 to 2022 run-up" (`about/page.tsx:138`) | Historical market context | ✅ Appropriate |
-| "REMAX Hall of Fame, 2024" (`about/page.tsx:145`) | Award year — accurate | ✅ Accurate |
-| "Entering his 24th year in real estate" (`about/page.tsx:138`) | Barrett licensed Sept 2003, year 24 = 2026/2027 | ✅ Accurate |
-| Hometown Heroes Program (`lenders/`, `buyers/`, guides) | Program active, amounts current | ✅ No change needed |
-
-No pages found referencing expired programs or obviously incorrect current year. ✅ PASS.
-
----
-
-## 12. Competitive Intel — Tampa Bay Real Estate
-
-Top 5 competitors for "tampa bay real estate" search results (December 2026):
-
-1. **Zillow / Trulia** — National portal, dominant in paid search. Strength: inventory breadth. Weakness: no local agent relationship.
-2. **Realtor.com** — Strong brand, NAR affiliation. Leads consumers to any agent.
-3. **Redfin** — Tech-forward, discounted commission pitch. Active in Tampa market.
-4. **Compass (Middleton Tampa Bay / Selling Tampa Bay Florida)** — RealTrends top volume team locally. High-end branding.
-5. **The Agency Tampa Bay** — Recently opened 9th Florida office, lifestyle branding, luxury focus.
-
-**nowtb.com differentiator:** Hyperlocal content depth (~5,900 pages), direct broker relationship, 23+ years Tampa Bay experience, no portal middleman.
-
----
-
-## Issues Requiring Attention
-
-| Priority | Issue | Action |
-|---|---|---|
-| ⚠️ Medium | Blog cron health unverifiable | Check Supabase `blog_posts` table — confirm posts exist after Nov 14 |
-
----
-
-## Issues Closed (No Action Needed)
-
-- Build warnings about 1,122 redirects — pre-existing, documented, no regression
-- `alt=""` on blog hero — intentional decorative image, WCAG-correct
-- 2022/2024 year references — historical context, accurate
-
----
-
-*Audit run: 2026-12-01. Next scheduled audit: 2027-01-01.*
+## Competitive intel ("tampa bay real estate")
+Top results were mostly portals/brokerages: Homes.com (Tampa Bay area listings), Compass agent teams (Margliano Team, Mike + Michelle, Jim Henning), NestSeekers, Corcoran (Sarasota–St. Petersburg), Northrop Realty, BEX Realty, and Real Geeks-based agent sites. Results were thin/noisy; no authoritative ranking.
