@@ -4658,3 +4658,17 @@ These had two internal links and no metaTitle or h1. Added: metaTitle (under 50 
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 151 — 2027-01-01
+
+**Posts improved (10 total):** siesta-key-fl-homes-for-sale-guide, siesta-key-fl-schools-guide, siesta-key-fl-commute-guide, siesta-key-fl-real-estate-guide, siesta-key-fl-cost-of-living, siesta-key-fl-property-taxes, siesta-key-fl-new-construction, siesta-key-fl-investment-property, siesta-key-fl-waterfront-homes, siesta-key-fl-flood-zones.
+
+These had two or three internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 50+ unique internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; updatedAt 2026-12-31. Existing BreadcrumbList and FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links: north-port guides (schools, commute, cost-of-living, property-taxes, new-construction, investment, waterfront), things-to-do-osprey-fl, things-to-do-ozona-fl, mulberry-fl-property-taxes, weeki-wachee-fl-investment-property, odessa guides, plant-city-fl-no-hoa-homes, is-westchase-fl-good-place-to-live, westchase-fl-real-estate-guide, wimauma-fl-property-taxes.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
