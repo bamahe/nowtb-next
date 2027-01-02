@@ -4672,3 +4672,17 @@ These had two or three internal links and no metaTitle or h1. Added: metaTitle (
 
 **Build:** Passed
 **Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
+
+
+---
+
+## Batch 152 — 2027-01-02
+
+**Posts improved (10 total):** north-port-fl-property-taxes, mulberry-fl-property-taxes, things-to-do-osprey-fl, weeki-wachee-fl-investment-property, things-to-do-ozona-fl, plant-city-fl-no-hoa-homes, brooksville-fl-homes-for-sale-affordable-living-north-tampa, spring-hill-fl-real-estate-guide-best-neighborhoods-prices, heritage-crest-valrico-new-phase-selling-fast, land-o-lakes-fl-homes-for-sale-guide.
+
+These had two or three internal links and no metaTitle or h1. Added: metaTitle (under 50 chars, differs from H1); question-style h1; metaDescription (110-170 chars, with CTA); "Where Can I Read More Related Guides?" section with 40-45 internal links (sibling guides, nearby city guides, city hubs, /property-management/, /sellers/, /buyers/, mortgage calculator, home valuation); Article schema with Barrett Henry as author; BreadcrumbList where missing; updatedAt 2027-01-01. Existing FAQPage schema left intact. No content removed. No web competitor research was run this batch (scheduled run, link and metadata pass only).
+
+**Note:** Still few internal links (3 each): odessa-fl-schools-guide, odessa-fl-property-taxes, north-port guides (schools, commute, cost-of-living, new-construction, investment, waterfront), brooksville-fl-investment-property, auburndale (cost-of-living, investment), bartow (new-construction, investment), dundee-fl-property-taxes, mulberry-fl-new-construction. About 1,270 posts still lack metaTitle/h1.
+
+**Build:** Passed
+**Files changed:** `src/data/posts-export.json`, `AUDIT-LOG.md`
